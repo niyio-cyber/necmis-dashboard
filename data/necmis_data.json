@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-27T19:41:44.929097Z",
+  "generated": "2026-11-28T18:32:40.357990Z",
   "summary": {
-    "total_opportunities": 27,
-    "total_value_low": 1894630715,
-    "total_value_high": 1894630715,
+    "total_opportunities": 28,
+    "total_value_low": 1897616974,
+    "total_value_high": 1897616974,
     "by_state": {
       "VT": 1,
       "NH": 3,
-      "ME": 8,
-      "MA": 19,
+      "ME": 2,
+      "MA": 22,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 26,
-      "news": 8,
-      "funding": 1
+      "dot_letting": 28,
+      "news": 4,
+      "funding": 0
     }
   },
   "dot_lettings": [
@@ -291,6 +291,25 @@
       ]
     },
     {
+      "id": "dc7eb6e39653",
+      "state": "MA",
+      "project_id": "616411",
+      "description": "Traffic Signal Master Control and Cabinet Assembly Installation at Various Locations",
+      "cost_low": 1860275,
+      "cost_high": 1860275,
+      "cost_display": "$1.9M",
+      "ad_date": "2026-11-28",
+      "let_date": null,
+      "project_type": "Traffic Signals",
+      "location": "District 5",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616411",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "42f693b51d15",
       "state": "MA",
       "project_id": "613113",
@@ -304,6 +323,26 @@
       "location": "Deerfield",
       "district": 2,
       "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=613113",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "a369cef29ba1",
+      "state": "MA",
+      "project_id": "616531",
+      "description": "Scheduled & Emergency Bridge Deck and Joint Repairs and Related Work at Various Locations along I-90",
+      "cost_low": 1125984,
+      "cost_high": 1125984,
+      "cost_display": "$1.1M",
+      "ad_date": "2026-11-28",
+      "let_date": null,
+      "project_type": "Bridge - Deck Repairs",
+      "location": "District 3",
+      "district": 3,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616531",
       "source": "MassDOT",
       "business_lines": [
         "highway",
@@ -524,13 +563,13 @@
   ],
   "news": [
     {
-      "id": "b64000870b57",
-      "title": "What\u2019s the cost of shortchanging our children on behavioral therapy? | Opinion",
-      "summary": "A child's development doesn't follow on an insurance company's calendar.",
-      "url": "https://www.pressherald.com/2026/11/27/whats-the-cost-of-shortchanging-our-children-on-behavioral-therapy-opinion/",
+      "id": "1162fd5435d8",
+      "title": "Disappointed by Sen. King\u2019s stance on BAAJA | Letter",
+      "summary": "Sen. King\u2019s\u00a0vote to approve the Bipartisan American Affordability and Jobs Act permitting bill is a major disappointment. The past two years have been a clear demonstration of just how weak our laws are when it comes to executive power. This bill guts environmental, tribal and historical protections",
+      "url": "https://www.pressherald.com/2026/11/28/disappointed-by-sen-kings-stance-on-baaja-letter/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -538,84 +577,14 @@
       ]
     },
     {
-      "id": "700e83ed51e6",
-      "title": "Will Maine highway plantings help or hurt monarch butterflies?",
-      "summary": "Researchers are split over the merits of creating a high-speed, salt-soaked pollinator pathway in a heavily forested state with little meadow habitat.",
-      "url": "https://www.pressherald.com/2026/11/27/will-maine-highway-plantings-help-or-hurt-monarch-butterflies/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-27",
+      "id": "807aa57437ea",
+      "title": "Milford bridge closes after failing inspection",
+      "summary": "The municipal bridge is being closed due to the results of a recent MassDOT inspection.",
+      "url": "https://www.masslive.com/centralmass/2026/11/central-mass-bridge-closing-for-repairs-after-failing-inspection.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-11-28",
       "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "ab6c1926993d",
-      "title": "BAAJA contains nothing to be afraid of | Letter",
-      "summary": "The Maine Sunday Telegram recently contained a full-page ad urging Sens. King and Collins to vote \u201cno\u201d on the Bipartisan American Affordability and Jobs Act, the permitting reform bill voted on last week by the U.S. Senate (both senators voted to support the bill). There was no reasoning behind the",
-      "url": "https://www.pressherald.com/2026/11/27/baaja-contains-nothing-to-be-afraid-of-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-27",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "e87449d8a0f6",
-      "title": "Questions about the data center proposed for Jay | Letter",
-      "summary": "The recent report on the data center at the former Jay mill was good as far as it went (\u201cJay data center could create up to 1,000 construction jobs, 150 permanent positions, developer says,\u201d Nov. 11), but left me with two concerns. How does the recycled water get cooled? And, does the current CMP el",
-      "url": "https://www.pressherald.com/2026/11/27/questions-about-the-data-center-proposed-for-jay-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-27",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a9ccd0773d32",
-      "title": "Tractor-trailer jackknifes after losing control on Maine road",
-      "summary": "Jay Hui, 25, lost control while descending at a curve in the road.",
-      "url": "https://www.bangordailynews.com/2026/11/27/central-maine/central-maine-police-courts/new-sharon-maine-mile-hill-road-tractor-trailer-crash/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-27",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "85626e5aa3e0",
-      "title": "Sales for Biden memoir fall far short of books by Obama, Clinton",
-      "summary": "Former President Joe Biden\u2019s \u201cPromise Me, America\u201d sold around 21,000 copies during its first week on sale, according to Circana. It sold well enough to top The New York Times nonfiction bestseller list, but didn\u2019t approach the level of memoirs by such predecessors as Barack Obama and Bill Clinton.",
-      "url": "https://www.bangordailynews.com/2026/11/27/nation/sales-for-biden-memoir-fall-far-short-of-books-by-obama-clinton/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-27",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4abd16c93313",
-      "title": "Belfast to seek bids on former county courthouse cleanup project",
-      "summary": "The city used approximately $283,000 in federal pandemic relief funds to offset the building's purchase price of $700,000.",
-      "url": "https://www.bangordailynews.com/2026/11/27/midcoast/midcoast-government/belfast-to-seek-bids-on-former-county-courthouse-cleanup-project/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-27",
-      "category": "funding",
       "priority": "high",
       "business_lines": [
         "highway"
