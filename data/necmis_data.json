@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-28T18:32:40.357990Z",
+  "generated": "2026-11-29T18:55:29.549301Z",
   "summary": {
     "total_opportunities": 28,
     "total_value_low": 1897616974,
     "total_value_high": 1897616974,
     "by_state": {
-      "VT": 1,
+      "VT": 2,
       "NH": 3,
-      "ME": 2,
-      "MA": 22,
+      "ME": 3,
+      "MA": 21,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,7 +16,7 @@
     },
     "by_category": {
       "dot_letting": 28,
-      "news": 4,
+      "news": 5,
       "funding": 0
     }
   },
@@ -563,13 +563,13 @@
   ],
   "news": [
     {
-      "id": "1162fd5435d8",
-      "title": "Disappointed by Sen. King\u2019s stance on BAAJA | Letter",
-      "summary": "Sen. King\u2019s\u00a0vote to approve the Bipartisan American Affordability and Jobs Act permitting bill is a major disappointment. The past two years have been a clear demonstration of just how weak our laws are when it comes to executive power. This bill guts environmental, tribal and historical protections",
-      "url": "https://www.pressherald.com/2026/11/28/disappointed-by-sen-kings-stance-on-baaja-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-28",
+      "id": "b1d76945780a",
+      "title": "Former Barre city manager appointed interim mayor",
+      "summary": "\u201cNot only is it an honor, because he's got big shoes to fill,\u201d Steve Mackenzie said of former Mayor Thom Lauzon, who died earlier this month. \u201cBut I think it's ironic that my municipal career with my hometown started and ended because of Thom.\u201d\nRead the story on VTDigger here:  Former Barre city ma",
+      "url": "https://vtdigger.org/2026/11/29/former-barre-city-manager-appointed-interim-mayor/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-11-29",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -577,13 +577,27 @@
       ]
     },
     {
-      "id": "807aa57437ea",
-      "title": "Milford bridge closes after failing inspection",
-      "summary": "The municipal bridge is being closed due to the results of a recent MassDOT inspection.",
-      "url": "https://www.masslive.com/centralmass/2026/11/central-mass-bridge-closing-for-repairs-after-failing-inspection.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-11-28",
+      "id": "a7b0baac9e5b",
+      "title": "Brunswick Airport meeting was poorly managed | Letter",
+      "summary": "High drama unfolded at the recent public meeting on the plan for Brunswick Airport presented by Midcoast Regional Redevelopment Authority. Council chambers were packed to overflow. The four-hour meeting opened with a 40-minute slide show by MRRA\u2019s consultant. The rest of the meeting was citizen ques",
+      "url": "https://www.pressherald.com/2026/11/29/brunswick-airport-meeting-was-poorly-managed-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-11-29",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "81ee5e85878e",
+      "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
+      "summary": "NEW YORK (AP) \u2014 As Democrats reeled from massive defeats in 2024, one of the few things they could agree on was that Republicans had drowned them out online. So left-wing strategists built a new digital infrastructure to change that, elevating feisty social media personalities who capitalized on pub",
+      "url": "https://www.bangordailynews.com/2026/11/29/nation/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-11-29",
       "category": "news",
       "priority": "high",
       "business_lines": [
