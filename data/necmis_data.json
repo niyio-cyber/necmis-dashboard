@@ -1,64 +1,26 @@
 {
-  "generated": "2026-11-30T23:45:40.257878Z",
+  "generated": "2026-12-02T08:18:22.903709Z",
   "summary": {
-    "total_opportunities": 31,
-    "total_value_low": 1897616974,
-    "total_value_high": 1897616974,
+    "total_opportunities": 27,
+    "total_value_low": 1890973204,
+    "total_value_high": 1890973204,
     "by_state": {
-      "VT": 2,
+      "VT": 4,
       "NH": 3,
-      "ME": 4,
-      "MA": 23,
+      "ME": 3,
+      "MA": 19,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 28,
-      "news": 5,
-      "funding": 3
+      "dot_letting": 26,
+      "news": 6,
+      "funding": 1
     }
   },
   "dot_lettings": [
-    {
-      "id": "77dd2d14350d",
-      "state": "MA",
-      "project_id": "616376",
-      "description": "Scheduled and Emergency Impact Attenuator Installation and Repairs at Various Locations",
-      "cost_low": 159724,
-      "cost_high": 159724,
-      "cost_display": "$160K",
-      "ad_date": "2026-11-07",
-      "let_date": null,
-      "project_type": "Impact Attenuators",
-      "location": "District 3",
-      "district": 3,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616376",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "360aad670ef7",
-      "state": "MA",
-      "project_id": "614107",
-      "description": "Scheduled and Emergency Drawbridge Operation, Repairs and Related Work at Various Locations",
-      "cost_low": 6484046,
-      "cost_high": 6484046,
-      "cost_display": "$6.5M",
-      "ad_date": "2026-10-24",
-      "let_date": null,
-      "project_type": "Drawbridge Maintenance",
-      "location": "District 4",
-      "district": 4,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=614107",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
     {
       "id": "f66a41c0a6d3",
       "state": "MA",
@@ -107,7 +69,7 @@
       "cost_display": "$2.7M",
       "ad_date": "2026-11-14",
       "let_date": null,
-      "project_type": "Crack Sealing",
+      "project_type": "Pavement - Surfacing",
       "location": "District 2",
       "district": 2,
       "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616473",
@@ -563,13 +525,13 @@
   ],
   "news": [
     {
-      "id": "e22a93638162",
-      "title": "Grateful for Sen. Susan Collins\u2019 service and legacy | Letter",
-      "summary": "The season of Thanksgiving, we have so many blessings to count: our church, our family, and this beautiful place we call home. This year, we add our deep and abiding gratitude for our senator, Susan Collins. For three decades, Sen. Collins has been the consummate public servant who has represented o",
-      "url": "https://www.pressherald.com/2026/11/30/grateful-for-sen-susan-collins-service-and-legacy-letter/",
+      "id": "e61c58fb1862",
+      "title": "High schools Tuesday: Yarmouth/Freeport girls hockey tops Biddeford co-op",
+      "summary": "Maya Nasveschuk leads the way with three goals and an assist. Maya Nasveschuk completed a hat trick in the third period and also set up a goal as Yarmouth/Freeport earned a 5-2 win over Biddeford/Thornton/Kennebunk/Wells in a girls hockey game Tuesday night at Travis Roy Arena. Avery Robinson and Er",
+      "url": "https://www.pressherald.com/2026/12/01/high-schools-tuesday-yarmouth-freeport-girls-hockey-tops-biddeford-co-op/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -577,13 +539,13 @@
       ]
     },
     {
-      "id": "6837e8f9a148",
-      "title": "Teddy Bear Toss at Wednesday\u2019s Husson men\u2019s basketball game",
-      "summary": "BANGOR \u2014 For its holiday service project this year, the Husson University\u2019s Sport Management Professional Development Association is hosting a Teddy Bear Toss during halftime at the Husson men\u2019s basketball game against the University of Maine at Fort Kent on Wednesday, Dec. 2 (tip-off at 7 p.m. at N",
-      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/teddy-bear-toss-at-wednesdays-husson-mens-basketball-game/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-30",
+      "id": "501af8224b2b",
+      "title": "Voters want affordability, and that starts with building homes",
+      "summary": "The new Legislature can ease Vermonters\u2019 budgets by giving small towns a simple model zoning code and fixing a permit appeals system that has stalled housing projects for years.\nRead the story on VTDigger here:  Voters want affordability, and that starts with building homes.",
+      "url": "https://vtdigger.org/2026/12/01/opinion-voters-want-affordability-and-that-starts-with-building-homes/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-01",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -591,15 +553,29 @@
       ]
     },
     {
-      "id": "af0f38384208",
-      "title": "Goodwill Northern New England selected for $100,000 Grant and Leadership Development Program to expand employment pathways across the state",
-      "summary": "PORTLAND \u2014 More than 23,000 Maine Supplemental Nutrition Assistance Program recipients are currently classified as work registrants, underscoring the potential need for employment and training support across the state. To help expand access to those opportunities, Bank of America named Goodwill Nort",
-      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/goodwill-northern-new-england-selected-for-100000-grant-and-leadership-development-program-to-expand-employment-pathways-across-the-state/",
+      "id": "e93b83e0de17",
+      "title": "Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader",
+      "summary": "Sen. Peter Welch was previously undecided but joined Sen. Bernie Sanders on Tuesday in voting against Sen. Chuck Schumer\u2019s bid for the top leadership post. \nRead the story on VTDigger here:  Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader.",
+      "url": "https://vtdigger.org/2026/12/01/vermonts-u-s-senators-back-chris-van-hollens-losing-bid-for-senate-leader/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "aggregates"
+      ]
+    },
+    {
+      "id": "796da16f83e1",
+      "title": "Driver airlifted after I-95 crash in central Maine",
+      "summary": "The crash at mile 128 on the southbound side of the highway was reported just after 1 p.m. Tuesday.",
+      "url": "https://www.bangordailynews.com/2026/12/01/central-maine/central-maine-police-courts/i-95-crash-oakland-maine/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-11-30",
-      "category": "funding",
-      "priority": "medium",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -619,29 +595,15 @@
       ]
     },
     {
-      "id": "e03b2a1c202f",
-      "title": "Springfield developer among buyers of former Southbridge Hotel & Conference Center",
-      "summary": "Dinesh Patel has worked with partners to revive Tower Square and its hotel in downtown Springfield.",
-      "url": "https://www.masslive.com/centralmass/2026/11/springfield-developer-among-buyers-of-former-southbridge-hotel-conference-center.html",
-      "source": "MassLive",
-      "state": "MA",
+      "id": "76926ca0560f",
+      "title": "Man Found Dead After House Fire in Stark",
+      "summary": "At 3:21 a.m. on Monday, Nov. 30, 2026, a 911 caller reported a fire at 1029 Stark Highway.\nThe post Man Found Dead After House Fire in Stark appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/11/30/man-found-dead-after-house-fire-in-stark/",
+      "source": "InDepthNH",
+      "state": "NH",
       "date": "2026-11-30",
       "category": "news",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "8c089cadc8b4",
-      "title": "Amazon slashed $52 off the wireless CarPlay & Android Auto adapter meant for holiday road trips",
-      "summary": "This 3-in-1 adapter turns your wired CarPlay into a wireless system \u2014 and streams Netflix, YouTube and TikTok through your hotspot while you're parked. Grab it now during Amazon's Cyber Monday sale.",
-      "url": "https://www.masslive.com/shopping-deals/2026/11/amazon-slashed-52-off-the-wireless-carplay-android-auto-adapter-meant-for-holiday-road-trips.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-11-30",
-      "category": "funding",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -654,20 +616,6 @@
       "source": "VTDigger",
       "state": "VT",
       "date": "2026-11-29",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "fa1312ddaa7a",
-      "title": "Woman Died, Man and Child Hurt in Thanksgiving Night Fire",
-      "summary": "At 11:11 p.m. Thanksgiving, a 911 caller reported hearing an explosion and then observed a home on fire at 298 Pleasant Pond Road in Francestown. The caller indicated that one person may still be inside the home.\nThe post Woman Died, Man and Child Hurt in Thanksgiving Night Fire appeared first on In",
-      "url": "https://indepthnh.org/2026/11/27/woman-died-man-and-child-hurt-in-thanksgiving-night-fire/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-11-27",
       "category": "news",
       "priority": "medium",
       "business_lines": [
