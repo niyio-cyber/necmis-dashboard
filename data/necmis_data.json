@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-02T08:18:22.903709Z",
+  "generated": "2026-12-03T12:57:51.793710Z",
   "summary": {
-    "total_opportunities": 27,
+    "total_opportunities": 28,
     "total_value_low": 1890973204,
     "total_value_high": 1890973204,
     "by_state": {
       "VT": 4,
       "NH": 3,
-      "ME": 3,
+      "ME": 6,
       "MA": 19,
       "NY": 1,
       "RI": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 26,
-      "news": 6,
-      "funding": 1
+      "news": 8,
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -525,15 +525,99 @@
   ],
   "news": [
     {
-      "id": "e61c58fb1862",
-      "title": "High schools Tuesday: Yarmouth/Freeport girls hockey tops Biddeford co-op",
-      "summary": "Maya Nasveschuk leads the way with three goals and an assist. Maya Nasveschuk completed a hat trick in the third period and also set up a goal as Yarmouth/Freeport earned a 5-2 win over Biddeford/Thornton/Kennebunk/Wells in a girls hockey game Tuesday night at Travis Roy Arena. Avery Robinson and Er",
-      "url": "https://www.pressherald.com/2026/12/01/high-schools-tuesday-yarmouth-freeport-girls-hockey-tops-biddeford-co-op/",
+      "id": "b75dd3ad9e8d",
+      "title": "Freeport Players to perform last \u2018Radio\u2019 broadcast after 20 years",
+      "summary": "'RADIO XX--WFCP Home Time Radio Hour' shows are this Friday through Sunday at the Freeport Performing Arts Center.",
+      "url": "https://www.pressherald.com/2026/12/03/freeport-players-to-perform-last-radio-broadcast-after-20-years/",
       "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-03",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "398157534843",
+      "title": "Maine\u2019s butterflies and bobolinks are under threat | Letter",
+      "summary": "I don't believe new planting in highway verges is the answer.",
+      "url": "https://www.pressherald.com/2026/12/03/maines-butterflies-and-bobolinks-are-under-threat-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-03",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "e6d36ddad1ac",
+      "title": "South Berwick\u2019s Town Hall renovation is nearly 3 months behind. How did that happen?",
+      "summary": "Foundational flaws and an asbestos discovery set construction back 11 weeks \u2014 and almost completely drained the contractor's contingency fund.",
+      "url": "https://www.pressherald.com/2026/12/03/south-berwicks-town-hall-renovation-is-nearly-3-months-behind-how-did-that-happen/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-03",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "b018b83b0901",
+      "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+      "summary": "WASHINGTON (AP) \u2014 Congress has passed a sweeping overhaul of the federal permitting system to make it easier to build big energy projects from power plants to gas pipelines and electric transmission lines. The bipartisan legislation capped years of failed efforts to overhaul a federal permitting pro",
+      "url": "https://www.bangordailynews.com/2026/12/03/nation/energy-developers-lawmakers-find-common-ground-on-permitting-changes-after-years-of-failed-efforts/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-03",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "f29f2acb855f",
+      "title": "Celebrate the Holidays at Stockbridge Theatre in Derry with Three Festive Performances",
+      "summary": "The holiday season comes alive at Stockbridge Theatre this December with three performances offering something for everyone. From the extraordinary vocals of Rockapella to the timeless magic of The Nutcracker and the high-energy celebration of Christmas with the Celts, audiences can enjoy a festive",
+      "url": "https://indepthnh.org/2026/12/02/celebrate-the-holidays-at-stockbridge-theatre-in-derry-with-three-festive-performances/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-03",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "9c974623b1e8",
+      "title": "Selling development rights kept our dairy farm going",
+      "summary": "Conserving a farm keeps the land affordable for the next generation and protects it from development.\nRead the story on VTDigger here:  Selling development rights kept our dairy farm going.",
+      "url": "https://vtdigger.org/2026/12/02/opinion-selling-development-rights-kept-our-dairy-farm-going/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-02",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "0134b034e621",
+      "title": "Drought\u2019s effects making fresh water more scarce in midcoast town",
+      "summary": "Harpswell has no municipal water system; homes and businesses get their water from wells that tap into the town's networks of bedrock cracks.",
+      "url": "https://www.bangordailynews.com/2026/12/02/midcoast/midcoast-environment/droughts-effects-making-fresh-water-more-scarce-in-midcoast-town/",
+      "source": "Bangor Daily News",
       "state": "ME",
       "date": "2026-12-02",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -567,20 +651,6 @@
       ]
     },
     {
-      "id": "796da16f83e1",
-      "title": "Driver airlifted after I-95 crash in central Maine",
-      "summary": "The crash at mile 128 on the southbound side of the highway was reported just after 1 p.m. Tuesday.",
-      "url": "https://www.bangordailynews.com/2026/12/01/central-maine/central-maine-police-courts/i-95-crash-oakland-maine/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-01",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "fcc7c63190c1",
       "title": "Rejected Hampton Rest Stop Bidder Had $240 Million for Project",
       "summary": "Three of Seacoast\u2019s equity partners, Brad Pernaw, Michael Sydney, and Robert Singer, produced documentation showing they had more than $239 million in ready money for the project, whereas the state was requiring bidder to prove they could come up with the total estimated costs of $85 million, accord",
@@ -590,34 +660,6 @@
       "date": "2026-11-30",
       "category": "funding",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "76926ca0560f",
-      "title": "Man Found Dead After House Fire in Stark",
-      "summary": "At 3:21 a.m. on Monday, Nov. 30, 2026, a 911 caller reported a fire at 1029 Stark Highway.\nThe post Man Found Dead After House Fire in Stark appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/11/30/man-found-dead-after-house-fire-in-stark/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-11-30",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "b1d76945780a",
-      "title": "Former Barre city manager appointed interim mayor",
-      "summary": "\u201cNot only is it an honor, because he's got big shoes to fill,\u201d Steve Mackenzie said of former Mayor Thom Lauzon, who died earlier this month. \u201cBut I think it's ironic that my municipal career with my hometown started and ended because of Thom.\u201d\nRead the story on VTDigger here:  Former Barre city ma",
-      "url": "https://vtdigger.org/2026/11/29/former-barre-city-manager-appointed-interim-mayor/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-11-29",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
