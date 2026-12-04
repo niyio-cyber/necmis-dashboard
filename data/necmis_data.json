@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-03T12:57:51.793710Z",
+  "generated": "2026-12-04T19:29:21.136269Z",
   "summary": {
-    "total_opportunities": 28,
+    "total_opportunities": 27,
     "total_value_low": 1890973204,
     "total_value_high": 1890973204,
     "by_state": {
-      "VT": 4,
-      "NH": 3,
-      "ME": 6,
-      "MA": 19,
+      "VT": 2,
+      "NH": 2,
+      "ME": 3,
+      "MA": 20,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 26,
-      "news": 8,
-      "funding": 2
+      "news": 4,
+      "funding": 1
     }
   },
   "dot_lettings": [
@@ -525,56 +525,42 @@
   ],
   "news": [
     {
-      "id": "b75dd3ad9e8d",
-      "title": "Freeport Players to perform last \u2018Radio\u2019 broadcast after 20 years",
-      "summary": "'RADIO XX--WFCP Home Time Radio Hour' shows are this Friday through Sunday at the Freeport Performing Arts Center.",
-      "url": "https://www.pressherald.com/2026/12/03/freeport-players-to-perform-last-radio-broadcast-after-20-years/",
+      "id": "154b6ca5f23b",
+      "title": "After Scarborough missed out on a grant, the future of Scottow Hill Road is uncertain",
+      "summary": "The town could replace the failing culvert to reopen the road or remove the culvert to permanently close the road and restore the stream.",
+      "url": "https://www.pressherald.com/2026/12/04/after-scarborough-missed-out-on-a-grant-the-future-of-scottow-hill-road-is-uncertain/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-03",
-      "category": "news",
+      "date": "2026-12-04",
+      "category": "funding",
       "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "398157534843",
-      "title": "Maine\u2019s butterflies and bobolinks are under threat | Letter",
-      "summary": "I don't believe new planting in highway verges is the answer.",
-      "url": "https://www.pressherald.com/2026/12/03/maines-butterflies-and-bobolinks-are-under-threat-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-03",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "e6d36ddad1ac",
-      "title": "South Berwick\u2019s Town Hall renovation is nearly 3 months behind. How did that happen?",
-      "summary": "Foundational flaws and an asbestos discovery set construction back 11 weeks \u2014 and almost completely drained the contractor's contingency fund.",
-      "url": "https://www.pressherald.com/2026/12/03/south-berwicks-town-hall-renovation-is-nearly-3-months-behind-how-did-that-happen/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-03",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "b018b83b0901",
-      "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
-      "summary": "WASHINGTON (AP) \u2014 Congress has passed a sweeping overhaul of the federal permitting system to make it easier to build big energy projects from power plants to gas pipelines and electric transmission lines. The bipartisan legislation capped years of failed efforts to overhaul a federal permitting pro",
-      "url": "https://www.bangordailynews.com/2026/12/03/nation/energy-developers-lawmakers-find-common-ground-on-permitting-changes-after-years-of-failed-efforts/",
+      "id": "4472fbbad2b9",
+      "title": "Fine Arts Commission backs returning Confederate Memorial to Arlington National Cemetery",
+      "summary": "The U.S. Commission of Fine Arts endorsed a plan to return the bronze Confederate Memorial to Arlington National Cemetery but said the military should drop plans to rename the monument after its sculptor and instead should use the original title commemorating the Confederacy. The development emerged",
+      "url": "https://www.bangordailynews.com/2026/12/04/nation/fine-arts-commission-backs-returning-confederate-memorial-to-arlington-national-cemetery/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-03",
-      "category": "funding",
+      "date": "2026-12-04",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "bb1088fc1140",
+      "title": "238 apartments approved for old Route 20 restaurant, motel site in Central Mass.",
+      "summary": "GoVenture Capital Group received planning board approval to build a 238-unit apartment complex with retail space on Route 20 in Shrewsbury, with construction set to begin in early 2027.",
+      "url": "https://www.masslive.com/centralmass/2026/12/200-apartments-approved-to-replace-old-central-mass-restaurant-motel-on-route-20.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-04",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
@@ -604,62 +590,6 @@
       "date": "2026-12-02",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "0134b034e621",
-      "title": "Drought\u2019s effects making fresh water more scarce in midcoast town",
-      "summary": "Harpswell has no municipal water system; homes and businesses get their water from wells that tap into the town's networks of bedrock cracks.",
-      "url": "https://www.bangordailynews.com/2026/12/02/midcoast/midcoast-environment/droughts-effects-making-fresh-water-more-scarce-in-midcoast-town/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-02",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "501af8224b2b",
-      "title": "Voters want affordability, and that starts with building homes",
-      "summary": "The new Legislature can ease Vermonters\u2019 budgets by giving small towns a simple model zoning code and fixing a permit appeals system that has stalled housing projects for years.\nRead the story on VTDigger here:  Voters want affordability, and that starts with building homes.",
-      "url": "https://vtdigger.org/2026/12/01/opinion-voters-want-affordability-and-that-starts-with-building-homes/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-01",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "e93b83e0de17",
-      "title": "Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader",
-      "summary": "Sen. Peter Welch was previously undecided but joined Sen. Bernie Sanders on Tuesday in voting against Sen. Chuck Schumer\u2019s bid for the top leadership post. \nRead the story on VTDigger here:  Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader.",
-      "url": "https://vtdigger.org/2026/12/01/vermonts-u-s-senators-back-chris-van-hollens-losing-bid-for-senate-leader/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-01",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "aggregates"
-      ]
-    },
-    {
-      "id": "fcc7c63190c1",
-      "title": "Rejected Hampton Rest Stop Bidder Had $240 Million for Project",
-      "summary": "Three of Seacoast\u2019s equity partners, Brad Pernaw, Michael Sydney, and Robert Singer, produced documentation showing they had more than $239 million in ready money for the project, whereas the state was requiring bidder to prove they could come up with the total estimated costs of $85 million, accord",
-      "url": "https://indepthnh.org/2026/11/30/rejected-hampton-rest-stop-bidder-had-240-million-for-project/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-11-30",
-      "category": "funding",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
