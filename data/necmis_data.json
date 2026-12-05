@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-04T19:29:21.136269Z",
+  "generated": "2026-12-05T18:59:07.412522Z",
   "summary": {
-    "total_opportunities": 27,
-    "total_value_low": 1890973204,
-    "total_value_high": 1890973204,
+    "total_opportunities": 29,
+    "total_value_low": 1893469724,
+    "total_value_high": 1893469724,
     "by_state": {
       "VT": 2,
-      "NH": 2,
-      "ME": 3,
-      "MA": 20,
+      "NH": 3,
+      "ME": 1,
+      "MA": 23,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 26,
+      "dot_letting": 28,
       "news": 4,
       "funding": 1
     }
@@ -57,25 +57,6 @@
       "source": "MassDOT",
       "business_lines": [
         "highway"
-      ]
-    },
-    {
-      "id": "9870bcbc82fa",
-      "state": "MA",
-      "project_id": "616473",
-      "description": "Crack Sealing and Pavement Preservation at Various Locations",
-      "cost_low": 2712150,
-      "cost_high": 2712150,
-      "cost_display": "$2.7M",
-      "ad_date": "2026-11-14",
-      "let_date": null,
-      "project_type": "Pavement - Surfacing",
-      "location": "District 2",
-      "district": 2,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616473",
-      "source": "MassDOT",
-      "business_lines": [
-        "hma"
       ]
     },
     {
@@ -171,6 +152,25 @@
       "source": "MassDOT",
       "business_lines": [
         "highway",
+        "hma"
+      ]
+    },
+    {
+      "id": "9870bcbc82fa",
+      "state": "MA",
+      "project_id": "616473",
+      "description": "Crack Sealing and Pavement Preservation at Various Locations",
+      "cost_low": 2712150,
+      "cost_high": 2712150,
+      "cost_display": "$2.7M",
+      "ad_date": "2026-11-14",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "District 2",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616473",
+      "source": "MassDOT",
+      "business_lines": [
         "hma"
       ]
     },
@@ -312,6 +312,25 @@
       ]
     },
     {
+      "id": "1ee57c6b5f23",
+      "state": "MA",
+      "project_id": "616498",
+      "description": "Scheduled & Emergency Repairs to Impact Attenuators at Various Locations",
+      "cost_low": 280000,
+      "cost_high": 280000,
+      "cost_display": "$280K",
+      "ad_date": "2026-12-05",
+      "let_date": null,
+      "project_type": "Impact Attenuators",
+      "location": "District 4",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616498",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "8709712846bf",
       "state": "MA",
       "project_id": "616403",
@@ -344,6 +363,25 @@
       "location": "District 6",
       "district": 6,
       "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616512",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "7df3c9970c65",
+      "state": "MA",
+      "project_id": "616516",
+      "description": "Scheduled & Emergency Guardrail & Fence Refurbishment & Snow Fence Installation at Various Locations",
+      "cost_low": 2216520,
+      "cost_high": 2216520,
+      "cost_display": "$2.2M",
+      "ad_date": "2026-12-05",
+      "let_date": null,
+      "project_type": "Guard Rail & Fencing",
+      "location": "District 6",
+      "district": 6,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616516",
       "source": "MassDOT",
       "business_lines": [
         "highway"
@@ -525,43 +563,43 @@
   ],
   "news": [
     {
-      "id": "154b6ca5f23b",
-      "title": "After Scarborough missed out on a grant, the future of Scottow Hill Road is uncertain",
-      "summary": "The town could replace the failing culvert to reopen the road or remove the culvert to permanently close the road and restore the stream.",
-      "url": "https://www.pressherald.com/2026/12/04/after-scarborough-missed-out-on-a-grant-the-future-of-scottow-hill-road-is-uncertain/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-04",
-      "category": "funding",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4472fbbad2b9",
-      "title": "Fine Arts Commission backs returning Confederate Memorial to Arlington National Cemetery",
-      "summary": "The U.S. Commission of Fine Arts endorsed a plan to return the bronze Confederate Memorial to Arlington National Cemetery but said the military should drop plans to rename the monument after its sculptor and instead should use the original title commemorating the Confederacy. The development emerged",
-      "url": "https://www.bangordailynews.com/2026/12/04/nation/fine-arts-commission-backs-returning-confederate-memorial-to-arlington-national-cemetery/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-04",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "bb1088fc1140",
-      "title": "238 apartments approved for old Route 20 restaurant, motel site in Central Mass.",
-      "summary": "GoVenture Capital Group received planning board approval to build a 238-unit apartment complex with retail space on Route 20 in Shrewsbury, with construction set to begin in early 2027.",
-      "url": "https://www.masslive.com/centralmass/2026/12/200-apartments-approved-to-replace-old-central-mass-restaurant-motel-on-route-20.html",
+      "id": "97983fb134b0",
+      "title": "Where to watch UConn vs. Maryland women\u2019s basketball for free today",
+      "summary": "The No. 6 Huskies head on the road to face the 7-1 Terrapins Saturday.",
+      "url": "https://www.masslive.com/tv/2026/12/where-to-watch-uconn-vs-maryland-womens-basketball-for-free-today.html",
       "source": "MassLive",
       "state": "MA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "category": "news",
       "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "a74c00bbd184",
+      "title": "NH man arrested after crashing into state police cruiser in Boston",
+      "summary": "The cruiser was parked along the side of the road, serving as part of a protective detail for MassDOT maintenance.",
+      "url": "https://www.masslive.com/news/2026/12/trooper-hospitalized-after-cruiser-struck-by-fleeing-driver-on-boston-highway.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-05",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "2e5e64db4e3b",
+      "title": "Northern Border\u2019s Grants announced to help rural economies from Swanzey to Berlin",
+      "summary": "From expanding childcare and workforce opportunities to improving Main Street infrastructure more than $8.6 million dollars will come from the federal government to rural New Hampshire to help grow economies, it was announced on Friday.\nThe post Northern Border\u2019s Grants announced to help rural econo",
+      "url": "https://indepthnh.org/2026/12/04/northern-borders-grants-announced-to-help-rural-economies-from-swanzey-to-berlin/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-04",
+      "category": "funding",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
