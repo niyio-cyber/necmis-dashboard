@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-05T18:59:07.412522Z",
+  "generated": "2026-12-06T18:56:28.047933Z",
   "summary": {
-    "total_opportunities": 29,
+    "total_opportunities": 30,
     "total_value_low": 1893469724,
     "total_value_high": 1893469724,
     "by_state": {
       "VT": 2,
       "NH": 3,
-      "ME": 1,
-      "MA": 23,
+      "ME": 4,
+      "MA": 21,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -17,7 +17,7 @@
     "by_category": {
       "dot_letting": 28,
       "news": 4,
-      "funding": 1
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -563,13 +563,27 @@
   ],
   "news": [
     {
-      "id": "97983fb134b0",
-      "title": "Where to watch UConn vs. Maryland women\u2019s basketball for free today",
-      "summary": "The No. 6 Huskies head on the road to face the 7-1 Terrapins Saturday.",
-      "url": "https://www.masslive.com/tv/2026/12/where-to-watch-uconn-vs-maryland-womens-basketball-for-free-today.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-05",
+      "id": "df534761375c",
+      "title": "Vermont projects awarded $8.2 million in regional economic development grants",
+      "summary": "The funding will support everything from new housing to modernized workforce training for loggers.\nRead the story on VTDigger here:  Vermont projects awarded $8.2 million in regional economic development grants.",
+      "url": "https://vtdigger.org/2026/12/06/vermont-projects-awarded-8-2-million-in-regional-economic-development-grants/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-06",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6d91fed571a0",
+      "title": "Municipal Waste Solutions CEO says Hampden plant almost at capacity",
+      "summary": "CEO Michael Carroll said with Augusta's Hatch Hill landfill coming aboard, they will have to think about adding a second facility.",
+      "url": "https://www.bangordailynews.com/2026/12/06/bangor/bangor-environment/municipal-waste-solutions-hampden-plant-almost-at-capacity/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-06",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -577,12 +591,26 @@
       ]
     },
     {
-      "id": "a74c00bbd184",
-      "title": "NH man arrested after crashing into state police cruiser in Boston",
-      "summary": "The cruiser was parked along the side of the road, serving as part of a protective detail for MassDOT maintenance.",
-      "url": "https://www.masslive.com/news/2026/12/trooper-hospitalized-after-cruiser-struck-by-fleeing-driver-on-boston-highway.html",
-      "source": "MassLive",
-      "state": "MA",
+      "id": "e1a661db08a6",
+      "title": "Chuck Schumer will not seek reelection in 2028",
+      "summary": "WASHINGTON (AP) \u2014 New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek reelection in 2028. Schumer\u2019s office confirmed the news originally reported in the New York Times. Democrats elected Schumer as Senate majori",
+      "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-06",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "946f4f465158",
+      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+      "summary": "NEW YORK (AP) \u2014 New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. \u201cHis life was not cheap. Our lives are not chea",
+      "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
+      "source": "Bangor Daily News",
+      "state": "ME",
       "date": "2026-12-05",
       "category": "news",
       "priority": "high",
@@ -614,20 +642,6 @@
       "date": "2026-12-03",
       "category": "news",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "9c974623b1e8",
-      "title": "Selling development rights kept our dairy farm going",
-      "summary": "Conserving a farm keeps the land affordable for the next generation and protects it from development.\nRead the story on VTDigger here:  Selling development rights kept our dairy farm going.",
-      "url": "https://vtdigger.org/2026/12/02/opinion-selling-development-rights-kept-our-dairy-farm-going/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-02",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
