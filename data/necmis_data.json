@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-06T18:56:28.047933Z",
+  "generated": "2026-12-08T00:05:28.370644Z",
   "summary": {
-    "total_opportunities": 30,
+    "total_opportunities": 31,
     "total_value_low": 1893469724,
     "total_value_high": 1893469724,
     "by_state": {
-      "VT": 2,
-      "NH": 3,
-      "ME": 4,
+      "VT": 3,
+      "NH": 2,
+      "ME": 3,
       "MA": 21,
       "NY": 1,
       "RI": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 28,
-      "news": 4,
-      "funding": 2
+      "news": 2,
+      "funding": 3
     }
   },
   "dot_lettings": [
@@ -563,6 +563,48 @@
   ],
   "news": [
     {
+      "id": "cc7e1aa24341",
+      "title": "Interim manager sees promise in Barre City\u2019s future",
+      "summary": "Patrick Cushing hopes to bring creative solutions to the city\u2019s population and infrastructure challenges.\nRead the story on VTDigger here:  Interim manager sees promise in Barre City\u2019s future.",
+      "url": "https://vtdigger.org/2026/12/07/interim-manager-sees-promise-in-barre-citys-future/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-07",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "064699349bb6",
+      "title": "Fall paddling on Waldo County\u2019s scenic ponds | Column",
+      "summary": "Outdoor adventurers can find no shortage of opportunities in the ponds dotting Waldo County.",
+      "url": "https://www.pressherald.com/2026/12/07/fall-paddling-on-waldo-countys-scenic-ponds-column/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-07",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "0bd4ee94918a",
+      "title": "White House taps $300M from TikTok settlement to pay for Trump\u2019s construction projects in Washington",
+      "summary": "WASHINGTON (AP) \u2014 The Trump administration plans to tap $300 million from a TikTok legal settlement with the Justice Department to pay for President Donald Trump\u2019s construction projects in Washington, Vice President JD Vance said Monday. Trump has launched multiple projects without seeking approval",
+      "url": "https://www.bangordailynews.com/2026/12/07/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-07",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "df534761375c",
       "title": "Vermont projects awarded $8.2 million in regional economic development grants",
       "summary": "The funding will support everything from new housing to modernized workforce training for loggers.\nRead the story on VTDigger here:  Vermont projects awarded $8.2 million in regional economic development grants.",
@@ -577,48 +619,6 @@
       ]
     },
     {
-      "id": "6d91fed571a0",
-      "title": "Municipal Waste Solutions CEO says Hampden plant almost at capacity",
-      "summary": "CEO Michael Carroll said with Augusta's Hatch Hill landfill coming aboard, they will have to think about adding a second facility.",
-      "url": "https://www.bangordailynews.com/2026/12/06/bangor/bangor-environment/municipal-waste-solutions-hampden-plant-almost-at-capacity/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-06",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "e1a661db08a6",
-      "title": "Chuck Schumer will not seek reelection in 2028",
-      "summary": "WASHINGTON (AP) \u2014 New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek reelection in 2028. Schumer\u2019s office confirmed the news originally reported in the New York Times. Democrats elected Schumer as Senate majori",
-      "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-06",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "946f4f465158",
-      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-      "summary": "NEW YORK (AP) \u2014 New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. \u201cHis life was not cheap. Our lives are not chea",
-      "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-05",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "2e5e64db4e3b",
       "title": "Northern Border\u2019s Grants announced to help rural economies from Swanzey to Berlin",
       "summary": "From expanding childcare and workforce opportunities to improving Main Street infrastructure more than $8.6 million dollars will come from the federal government to rural New Hampshire to help grow economies, it was announced on Friday.\nThe post Northern Border\u2019s Grants announced to help rural econo",
@@ -627,20 +627,6 @@
       "state": "NH",
       "date": "2026-12-04",
       "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "f29f2acb855f",
-      "title": "Celebrate the Holidays at Stockbridge Theatre in Derry with Three Festive Performances",
-      "summary": "The holiday season comes alive at Stockbridge Theatre this December with three performances offering something for everyone. From the extraordinary vocals of Rockapella to the timeless magic of The Nutcracker and the high-energy celebration of Christmas with the Celts, audiences can enjoy a festive",
-      "url": "https://indepthnh.org/2026/12/02/celebrate-the-holidays-at-stockbridge-theatre-in-derry-with-three-festive-performances/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-03",
-      "category": "news",
       "priority": "high",
       "business_lines": [
         "highway"
