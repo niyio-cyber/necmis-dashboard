@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-08T00:05:28.370644Z",
+  "generated": "2026-12-08T22:06:49.647565Z",
   "summary": {
-    "total_opportunities": 31,
+    "total_opportunities": 30,
     "total_value_low": 1893469724,
     "total_value_high": 1893469724,
     "by_state": {
       "VT": 3,
       "NH": 2,
-      "ME": 3,
+      "ME": 2,
       "MA": 21,
       "NY": 1,
       "RI": 1,
@@ -17,7 +17,7 @@
     "by_category": {
       "dot_letting": 28,
       "news": 2,
-      "funding": 3
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -563,6 +563,20 @@
   ],
   "news": [
     {
+      "id": "e8b2980dcecc",
+      "title": "Mainers should not pay for somebody else\u2019s power | Letter",
+      "summary": "In Steve Heinz\u2019s Dec. 2 op-ed, \u201cPermitting reform shouldn\u2019t be a license to kill Maine\u2019s rivers,\u201d he closes with a line every Mainer can sign: We want jobs and affordability. So, let\u2019s talk about the part of this bill that lands on the kitchen table. Whether a Maine town welcomes a data center is th",
+      "url": "https://www.pressherald.com/2026/12/08/mainers-should-not-pay-for-somebody-elses-power-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-08",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "cc7e1aa24341",
       "title": "Interim manager sees promise in Barre City\u2019s future",
       "summary": "Patrick Cushing hopes to bring creative solutions to the city\u2019s population and infrastructure challenges.\nRead the story on VTDigger here:  Interim manager sees promise in Barre City\u2019s future.",
@@ -572,34 +586,6 @@
       "date": "2026-12-07",
       "category": "news",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "064699349bb6",
-      "title": "Fall paddling on Waldo County\u2019s scenic ponds | Column",
-      "summary": "Outdoor adventurers can find no shortage of opportunities in the ponds dotting Waldo County.",
-      "url": "https://www.pressherald.com/2026/12/07/fall-paddling-on-waldo-countys-scenic-ponds-column/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-07",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "0bd4ee94918a",
-      "title": "White House taps $300M from TikTok settlement to pay for Trump\u2019s construction projects in Washington",
-      "summary": "WASHINGTON (AP) \u2014 The Trump administration plans to tap $300 million from a TikTok legal settlement with the Justice Department to pay for President Donald Trump\u2019s construction projects in Washington, Vice President JD Vance said Monday. Trump has launched multiple projects without seeking approval",
-      "url": "https://www.bangordailynews.com/2026/12/07/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-07",
-      "category": "funding",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
