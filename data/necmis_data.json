@@ -1,160 +1,26 @@
 {
-  "generated": "2026-12-08T22:06:49.647565Z",
+  "generated": "2026-12-10T01:08:34.531375Z",
   "summary": {
-    "total_opportunities": 30,
-    "total_value_low": 1893469724,
-    "total_value_high": 1893469724,
+    "total_opportunities": 23,
+    "total_value_low": 1753126499,
+    "total_value_high": 1753126499,
     "by_state": {
       "VT": 3,
       "NH": 2,
-      "ME": 2,
-      "MA": 21,
+      "ME": 3,
+      "MA": 14,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 28,
-      "news": 2,
+      "dot_letting": 21,
+      "news": 3,
       "funding": 2
     }
   },
   "dot_lettings": [
-    {
-      "id": "f66a41c0a6d3",
-      "state": "MA",
-      "project_id": "612193",
-      "description": "Bridge Preservation, A-09-022, I-93 over Merrimack River",
-      "cost_low": 105212926,
-      "cost_high": 105212926,
-      "cost_display": "$105.2M",
-      "ad_date": "2026-08-22",
-      "let_date": null,
-      "project_type": "Bridge - Construction",
-      "location": "Andover",
-      "district": 4,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=612193",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4052c85ffb35",
-      "state": "MA",
-      "project_id": "616504",
-      "description": "Roadside Maintenance on Route 16",
-      "cost_low": 700000,
-      "cost_high": 700000,
-      "cost_display": "$700K",
-      "ad_date": "2026-10-31",
-      "let_date": null,
-      "project_type": "Mowing and Spraying",
-      "location": "Chelsea - Everett - Medford - Revere",
-      "district": 4,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616504",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "89ca905f6d30",
-      "state": "MA",
-      "project_id": "616494",
-      "description": "Sidewalk Repairs & Improvements at Various Locations",
-      "cost_low": 1000000,
-      "cost_high": 1000000,
-      "cost_display": "$1.0M",
-      "ad_date": "2026-11-14",
-      "let_date": null,
-      "project_type": "Highway - Construction , Highway - Sidewalk And Curbing",
-      "location": "District 4",
-      "district": 4,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616494",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "8b65ec904d4e",
-      "state": "MA",
-      "project_id": "616496",
-      "description": "Scheduled and Emergency Fabrication and Installation of Overhead and Ground Mounted Guide Signs at Various Locations",
-      "cost_low": 900000,
-      "cost_high": 900000,
-      "cost_display": "$900K",
-      "ad_date": "2026-11-14",
-      "let_date": null,
-      "project_type": "Signing - Structural",
-      "location": "District 4",
-      "district": 4,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616496",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "210aa4ab6411",
-      "state": "MA",
-      "project_id": "616511",
-      "description": "Scheduled & Emergency Structural & Substructure Repairs at Various Locations",
-      "cost_low": 8490935,
-      "cost_high": 8490935,
-      "cost_display": "$8.5M",
-      "ad_date": "2026-10-31",
-      "let_date": null,
-      "project_type": "Bridge - Construction",
-      "location": "District 6",
-      "district": 6,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616511",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a4718246bd5c",
-      "state": "MA",
-      "project_id": "613185",
-      "description": "Bridge Preservation, H-27-006 (0DH), State Route 112/East Main Street over CSXT and Westfield River",
-      "cost_low": 19433277,
-      "cost_high": 19433277,
-      "cost_display": "$19.4M",
-      "ad_date": "2026-08-15",
-      "let_date": null,
-      "project_type": "Bridge - Construction",
-      "location": "Huntington",
-      "district": 1,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=613185",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "ae60ab0ed3d0",
-      "state": "MA",
-      "project_id": "612089",
-      "description": "Resurfacing and Related Work on Route 131",
-      "cost_low": 4606087,
-      "cost_high": 4606087,
-      "cost_display": "$4.6M",
-      "ad_date": "2026-10-31",
-      "let_date": null,
-      "project_type": "Pavement - Surfacing",
-      "location": "Southbridge",
-      "district": 3,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=612089",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway",
-        "hma"
-      ]
-    },
     {
       "id": "9870bcbc82fa",
       "state": "MA",
@@ -563,27 +429,27 @@
   ],
   "news": [
     {
-      "id": "e8b2980dcecc",
-      "title": "Mainers should not pay for somebody else\u2019s power | Letter",
-      "summary": "In Steve Heinz\u2019s Dec. 2 op-ed, \u201cPermitting reform shouldn\u2019t be a license to kill Maine\u2019s rivers,\u201d he closes with a line every Mainer can sign: We want jobs and affordability. So, let\u2019s talk about the part of this bill that lands on the kitchen table. Whether a Maine town welcomes a data center is th",
-      "url": "https://www.pressherald.com/2026/12/08/mainers-should-not-pay-for-somebody-elses-power-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-08",
-      "category": "news",
+      "id": "3c7056f23431",
+      "title": "Pit project pursuer appeals permit disapproval",
+      "summary": "The project seeks to build out two new gravel pits that would remove 3 million cubic yards of material and generate between 40 and 80 truckloads a day.\nRead the story on VTDigger here:  Pit project pursuer appeals permit disapproval.",
+      "url": "https://vtdigger.org/2026/12/09/pit-project-pursuer-appeals-permit-disapproval/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-09",
+      "category": "funding",
       "priority": "medium",
       "business_lines": [
-        "highway"
+        "aggregates"
       ]
     },
     {
-      "id": "cc7e1aa24341",
-      "title": "Interim manager sees promise in Barre City\u2019s future",
-      "summary": "Patrick Cushing hopes to bring creative solutions to the city\u2019s population and infrastructure challenges.\nRead the story on VTDigger here:  Interim manager sees promise in Barre City\u2019s future.",
-      "url": "https://vtdigger.org/2026/12/07/interim-manager-sees-promise-in-barre-citys-future/",
+      "id": "3b69e2cc02f1",
+      "title": "Weighting game: Towns at odds with state over bridges",
+      "summary": "The Stowe Public Works Department determined that four bridges in town meet the state\u2019s 24,000-pound requirement but are \u201cof concern\u201d for considerably heavier vehicles that may use them.\nRead the story on VTDigger here:  Weighting game: Towns at odds with state over bridges.",
+      "url": "https://vtdigger.org/2026/12/09/weighting-game-towns-at-odds-with-state-over-bridges/",
       "source": "VTDigger",
       "state": "VT",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -591,28 +457,42 @@
       ]
     },
     {
-      "id": "df534761375c",
-      "title": "Vermont projects awarded $8.2 million in regional economic development grants",
-      "summary": "The funding will support everything from new housing to modernized workforce training for loggers.\nRead the story on VTDigger here:  Vermont projects awarded $8.2 million in regional economic development grants.",
-      "url": "https://vtdigger.org/2026/12/06/vermont-projects-awarded-8-2-million-in-regional-economic-development-grants/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-06",
+      "id": "8305cb9e6f12",
+      "title": "Smith receives Doty-Woodward Community Service Award",
+      "summary": "BELFAST \u2013 Penobscot Community Health Care presented its 2026 Doty-Woodward Community Service Award to Dianne Smith of Searsport on Saturday, Dec. 5 at the Greater Bay Area Ministerium\u2019s fundraising dinner in Belfast. The annual dinner supports the Interfaith Fuel Fund, which helps local residents af",
+      "url": "https://www.bangordailynews.com/2026/12/09/bdn-maine/smith-receives-doty-woodward-community-service-award/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-09",
       "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "4db94272c6fe",
+      "title": "Southern Maine town temporarily bans data centers",
+      "summary": "With Tuesday's vote, Hollis becomes the latest Maine town to preemptively pause development of the controversial facilities.",
+      "url": "https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-09",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "2e5e64db4e3b",
-      "title": "Northern Border\u2019s Grants announced to help rural economies from Swanzey to Berlin",
-      "summary": "From expanding childcare and workforce opportunities to improving Main Street infrastructure more than $8.6 million dollars will come from the federal government to rural New Hampshire to help grow economies, it was announced on Friday.\nThe post Northern Border\u2019s Grants announced to help rural econo",
-      "url": "https://indepthnh.org/2026/12/04/northern-borders-grants-announced-to-help-rural-economies-from-swanzey-to-berlin/",
+      "id": "891628efcdae",
+      "title": "U.S. Sen. Jeanne Shaheen Bids Farewell, Urges \u2018Compromise\u2019 To Get Things Done",
+      "summary": "Jeanne Shaheen, the first woman to be both a U.S. Senator and Governor in the nation, bid farewell from the U.S. Senate Floor in Washington, Wednesday, her last official act.\nThe post U.S. Sen. Jeanne Shaheen Bids Farewell, Urges \u2018Compromise\u2019 To Get Things Done appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/09/u-s-sen-jeanne-shaheen-bids-farewell-and-urges-compromise-to-get-things-done/",
       "source": "InDepthNH",
       "state": "NH",
-      "date": "2026-12-04",
-      "category": "funding",
+      "date": "2026-12-09",
+      "category": "news",
       "priority": "high",
       "business_lines": [
         "highway"
