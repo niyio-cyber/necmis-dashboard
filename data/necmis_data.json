@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-10T01:08:34.531375Z",
+  "generated": "2026-12-11T03:56:55.199159Z",
   "summary": {
-    "total_opportunities": 23,
+    "total_opportunities": 22,
     "total_value_low": 1753126499,
     "total_value_high": 1753126499,
     "by_state": {
       "VT": 3,
       "NH": 2,
-      "ME": 3,
+      "ME": 4,
       "MA": 14,
       "NY": 1,
       "RI": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 21,
-      "news": 3,
-      "funding": 2
+      "news": 5,
+      "funding": 1
     }
   },
   "dot_lettings": [
@@ -429,6 +429,48 @@
   ],
   "news": [
     {
+      "id": "dddbebeaa7da",
+      "title": "Work at Portland\u2019s Congress Square will close High Street at night",
+      "summary": "Construction will close High Street northbound from Congress Street during nighttime hours from Dec. 14-17. It will be one lane during the day.",
+      "url": "https://www.pressherald.com/2026/12/10/work-at-portlands-congress-square-will-close-high-street-at-night/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-10",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "453257c23558",
+      "title": "Judge won\u2019t disqualify himself in Kohberger\u2019s bid to withdraw guilty plea to college murders",
+      "summary": "BOISE, Idaho (AP) \u2014 The Idaho judge who sentenced Bryan Kohberger to life in prison without parole for the murders of four University of Idaho students says he won\u2019t disqualify himself from Kohberger\u2019s bid to withdraw his guilty plea. Fourth District Judge Steven Hippler told Kohberger and his defen",
+      "url": "https://www.bangordailynews.com/2026/12/10/nation/judge-wont-disqualify-himself-in-kohbergers-bid-to-withdraw-guilty-plea-to-college-murders/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-10",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "7128dd903122",
+      "title": "Broadway will close overnight again for removal of temporary I-95 bridge",
+      "summary": "The road will be closed from 8 p.m. to 6 a.m. Monday through Thursday.",
+      "url": "https://www.bangordailynews.com/2026/12/10/bangor/bangor-government/bangor-maine-broadway-closures-interstate-95-bridge-removal-december-14-17/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-10",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "3c7056f23431",
       "title": "Pit project pursuer appeals permit disapproval",
       "summary": "The project seeks to build out two new gravel pits that would remove 3 million cubic yards of material and generate between 40 and 80 truckloads a day.\nRead the story on VTDigger here:  Pit project pursuer appeals permit disapproval.",
@@ -452,34 +494,6 @@
       "date": "2026-12-09",
       "category": "news",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "8305cb9e6f12",
-      "title": "Smith receives Doty-Woodward Community Service Award",
-      "summary": "BELFAST \u2013 Penobscot Community Health Care presented its 2026 Doty-Woodward Community Service Award to Dianne Smith of Searsport on Saturday, Dec. 5 at the Greater Bay Area Ministerium\u2019s fundraising dinner in Belfast. The annual dinner supports the Interfaith Fuel Fund, which helps local residents af",
-      "url": "https://www.bangordailynews.com/2026/12/09/bdn-maine/smith-receives-doty-woodward-community-service-award/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-09",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4db94272c6fe",
-      "title": "Southern Maine town temporarily bans data centers",
-      "summary": "With Tuesday's vote, Hollis becomes the latest Maine town to preemptively pause development of the controversial facilities.",
-      "url": "https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-09",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
