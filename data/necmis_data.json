@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-11T03:56:55.199159Z",
+  "generated": "2026-12-12T03:48:00.354844Z",
   "summary": {
-    "total_opportunities": 22,
-    "total_value_low": 1753126499,
-    "total_value_high": 1753126499,
+    "total_opportunities": 26,
+    "total_value_low": 1768404693,
+    "total_value_high": 1768404693,
     "by_state": {
       "VT": 3,
-      "NH": 2,
-      "ME": 4,
-      "MA": 14,
+      "NH": 3,
+      "ME": 6,
+      "MA": 18,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 21,
-      "news": 5,
-      "funding": 1
+      "dot_letting": 24,
+      "news": 8,
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -216,6 +216,25 @@
       ]
     },
     {
+      "id": "9ecdd09c1c61",
+      "state": "MA",
+      "project_id": "616406",
+      "description": "Highway Sweeping at Various Locations",
+      "cost_low": 1550000,
+      "cost_high": 1550000,
+      "cost_display": "$1.6M",
+      "ad_date": "2026-12-12",
+      "let_date": null,
+      "project_type": "Street Sweeping",
+      "location": "District 5",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616406",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "42b7b85114a3",
       "state": "MA",
       "project_id": "616512",
@@ -270,6 +289,45 @@
       "source": "MassDOT",
       "business_lines": [
         "highway"
+      ]
+    },
+    {
+      "id": "28422245f301",
+      "state": "MA",
+      "project_id": "616465",
+      "description": "Scheduled and Emergency Bridge Substructure Repairs at Various Locations",
+      "cost_low": 2486683,
+      "cost_high": 2486683,
+      "cost_display": "$2.5M",
+      "ad_date": "2026-12-12",
+      "let_date": null,
+      "project_type": "Bridge - Construction",
+      "location": "District 2",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616465",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "c75c28f077ba",
+      "state": "MA",
+      "project_id": "613382",
+      "description": "Interstate Pavement Preservation and Related Work on I-95",
+      "cost_low": 11241511,
+      "cost_high": 11241511,
+      "cost_display": "$11.2M",
+      "ad_date": "2026-12-12",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "Dedham - Needham",
+      "district": 6,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=613382",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "hma"
       ]
     },
     {
@@ -429,27 +487,13 @@
   ],
   "news": [
     {
-      "id": "dddbebeaa7da",
-      "title": "Work at Portland\u2019s Congress Square will close High Street at night",
-      "summary": "Construction will close High Street northbound from Congress Street during nighttime hours from Dec. 14-17. It will be one lane during the day.",
-      "url": "https://www.pressherald.com/2026/12/10/work-at-portlands-congress-square-will-close-high-street-at-night/",
+      "id": "fe3a9d27452a",
+      "title": "Biddeford girls basketball aces early test against Thornton Academy",
+      "summary": "With Gabriella Silva and Jordyn Crump leading the way, the Tigers take command early and score an impressive win over their rival.",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-girls-basketball-aces-early-test-against-thornton-academy/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-10",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "453257c23558",
-      "title": "Judge won\u2019t disqualify himself in Kohberger\u2019s bid to withdraw guilty plea to college murders",
-      "summary": "BOISE, Idaho (AP) \u2014 The Idaho judge who sentenced Bryan Kohberger to life in prison without parole for the murders of four University of Idaho students says he won\u2019t disqualify himself from Kohberger\u2019s bid to withdraw his guilty plea. Fourth District Judge Steven Hippler told Kohberger and his defen",
-      "url": "https://www.bangordailynews.com/2026/12/10/nation/judge-wont-disqualify-himself-in-kohbergers-bid-to-withdraw-guilty-plea-to-college-murders/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -457,13 +501,83 @@
       ]
     },
     {
-      "id": "7128dd903122",
-      "title": "Broadway will close overnight again for removal of temporary I-95 bridge",
-      "summary": "The road will be closed from 8 p.m. to 6 a.m. Monday through Thursday.",
-      "url": "https://www.bangordailynews.com/2026/12/10/bangor/bangor-government/bangor-maine-broadway-closures-interstate-95-bridge-removal-december-14-17/",
+      "id": "bb2e2cb3e909",
+      "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
+      "summary": "Linda McMahon rounded out a 50-state tour Friday with a stop at Biddeford Regional Center of Technology.",
+      "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "5d1ce8dfd695",
+      "title": "From Biddeford to beyond: Maine workers help shape the future of aerospace",
+      "summary": "From weaving carbon fibers to developing next-generation materials, FMI offers opportunities to build a career while contributing to some of the world's most ambitious aerospace projects.",
+      "url": "https://www.pressherald.com/2026/12/11/from-biddeford-to-beyond-maine-workers-help-shape-the-future-of-aerospace/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "d634f7a2a9bd",
+      "title": "Biddeford parking garage subscription rates could increase next year",
+      "summary": "Hourly rates in the Pearl Street garage look likely to remain at $2, but 24/7 reserved spaces could nearly double in cost if the City Council approves.",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-parking-garage-subscription-rates-could-increase-next-year/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "763c96e1a580",
+      "title": "Education Secretary Linda McMahon ends 50-state tour in Maine",
+      "summary": "McMahon visited schools in Windham and Biddeford as part of her \u201cReturning Education to the States Tour.\"",
+      "url": "https://www.bangordailynews.com/2026/12/11/portland/portland-education/linda-mcmahon-visits-maine/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6fa1b662a76e",
+      "title": "Bill Would Study Forest Carbon Capture and Development of AI Data Centers",
+      "summary": "A study of New Hampshire's private forests being used to offset carbon emissions and how they could be used by AI data centers is part of a bill that legislators will consider in the coming year.\nThe post Bill Would Study Forest Carbon Capture and Development of AI Data Centers appeared first on InD",
+      "url": "https://indepthnh.org/2026/12/11/bill-would-study-forest-carbon-capture-and-development-of-ai-data-centers/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "3aa90ccc1e35",
+      "title": "Low-number whale license plates up for auction in Massachusetts",
+      "summary": "Only an estimated 384 North Atlantic right whales remain in the world. Now you can bid on a Massachusetts license plate that bears that number \u2014 here's how.",
+      "url": "https://www.masslive.com/news/2026/12/rare-mass-whale-license-plates-up-for-auction-with-numbers-as-low-as-4.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-11",
       "category": "news",
       "priority": "high",
       "business_lines": [
