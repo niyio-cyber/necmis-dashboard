@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-12T03:48:00.354844Z",
+  "generated": "2026-12-13T02:25:04.415173Z",
   "summary": {
-    "total_opportunities": 26,
+    "total_opportunities": 25,
     "total_value_low": 1768404693,
     "total_value_high": 1768404693,
     "by_state": {
-      "VT": 3,
+      "VT": 2,
       "NH": 3,
-      "ME": 6,
-      "MA": 18,
+      "ME": 2,
+      "MA": 17,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 24,
-      "news": 8,
-      "funding": 2
+      "news": 3,
+      "funding": 1
     }
   },
   "dot_lettings": [
@@ -487,73 +487,18 @@
   ],
   "news": [
     {
-      "id": "fe3a9d27452a",
-      "title": "Biddeford girls basketball aces early test against Thornton Academy",
-      "summary": "With Gabriella Silva and Jordyn Crump leading the way, the Tigers take command early and score an impressive win over their rival.",
-      "url": "https://www.pressherald.com/2026/12/11/biddeford-girls-basketball-aces-early-test-against-thornton-academy/",
+      "id": "1d9cc113a224",
+      "title": "Driving the Golden Road is quite an adventure",
+      "summary": "The 96-mile gravel road was built as a logging thruway but is now more used as a portal into a recreation bonanza.",
+      "url": "https://www.pressherald.com/2026/12/12/driving-the-golden-road-is-quite-an-adventure/",
       "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-12",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "bb2e2cb3e909",
-      "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
-      "summary": "Linda McMahon rounded out a 50-state tour Friday with a stop at Biddeford Regional Center of Technology.",
-      "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-11",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "5d1ce8dfd695",
-      "title": "From Biddeford to beyond: Maine workers help shape the future of aerospace",
-      "summary": "From weaving carbon fibers to developing next-generation materials, FMI offers opportunities to build a career while contributing to some of the world's most ambitious aerospace projects.",
-      "url": "https://www.pressherald.com/2026/12/11/from-biddeford-to-beyond-maine-workers-help-shape-the-future-of-aerospace/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-11",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "d634f7a2a9bd",
-      "title": "Biddeford parking garage subscription rates could increase next year",
-      "summary": "Hourly rates in the Pearl Street garage look likely to remain at $2, but 24/7 reserved spaces could nearly double in cost if the City Council approves.",
-      "url": "https://www.pressherald.com/2026/12/11/biddeford-parking-garage-subscription-rates-could-increase-next-year/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-11",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "763c96e1a580",
-      "title": "Education Secretary Linda McMahon ends 50-state tour in Maine",
-      "summary": "McMahon visited schools in Windham and Biddeford as part of her \u201cReturning Education to the States Tour.\"",
-      "url": "https://www.bangordailynews.com/2026/12/11/portland/portland-education/linda-mcmahon-visits-maine/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-11",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
+        "highway",
+        "aggregates"
       ]
     },
     {
@@ -571,20 +516,6 @@
       ]
     },
     {
-      "id": "3aa90ccc1e35",
-      "title": "Low-number whale license plates up for auction in Massachusetts",
-      "summary": "Only an estimated 384 North Atlantic right whales remain in the world. Now you can bid on a Massachusetts license plate that bears that number \u2014 here's how.",
-      "url": "https://www.masslive.com/news/2026/12/rare-mass-whale-license-plates-up-for-auction-with-numbers-as-low-as-4.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-11",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "3c7056f23431",
       "title": "Pit project pursuer appeals permit disapproval",
       "summary": "The project seeks to build out two new gravel pits that would remove 3 million cubic yards of material and generate between 40 and 80 truckloads a day.\nRead the story on VTDigger here:  Pit project pursuer appeals permit disapproval.",
@@ -596,20 +527,6 @@
       "priority": "medium",
       "business_lines": [
         "aggregates"
-      ]
-    },
-    {
-      "id": "3b69e2cc02f1",
-      "title": "Weighting game: Towns at odds with state over bridges",
-      "summary": "The Stowe Public Works Department determined that four bridges in town meet the state\u2019s 24,000-pound requirement but are \u201cof concern\u201d for considerably heavier vehicles that may use them.\nRead the story on VTDigger here:  Weighting game: Towns at odds with state over bridges.",
-      "url": "https://vtdigger.org/2026/12/09/weighting-game-towns-at-odds-with-state-over-bridges/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-09",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
       ]
     },
     {
