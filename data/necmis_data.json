@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T02:25:04.415173Z",
+  "generated": "2026-12-14T02:12:47.787894Z",
   "summary": {
-    "total_opportunities": 25,
+    "total_opportunities": 24,
     "total_value_low": 1768404693,
     "total_value_high": 1768404693,
     "by_state": {
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 24,
-      "news": 3,
-      "funding": 1
+      "news": 4,
+      "funding": 0
     }
   },
   "dot_lettings": [
@@ -487,18 +487,31 @@
   ],
   "news": [
     {
-      "id": "1d9cc113a224",
-      "title": "Driving the Golden Road is quite an adventure",
-      "summary": "The 96-mile gravel road was built as a logging thruway but is now more used as a portal into a recreation bonanza.",
-      "url": "https://www.pressherald.com/2026/12/12/driving-the-golden-road-is-quite-an-adventure/",
+      "id": "fe83cbc48676",
+      "title": "Connecting the dots on Vermont\u2019s changing health care system",
+      "summary": "VTDigger strives to bring you the most up-to-date information about changes to insurance, Medicaid and hospital costs.\nRead the story on VTDigger here:  Connecting the dots on Vermont\u2019s changing health care system.",
+      "url": "https://vtdigger.org/2026/12/13/connecting-the-dots-on-vermonts-changing-health-care-system/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-13",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "c0262612439a",
+      "title": "Maternal healthcare in Maine requires careful intervention | Opinion",
+      "summary": "Four interlocking areas are ripe for the concrete policymaking that can pull us out of this crisis of access.",
+      "url": "https://www.pressherald.com/2026/12/13/maternal-healthcare-in-maine-requires-intervention-now-opinion/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "category": "news",
       "priority": "medium",
       "business_lines": [
-        "highway",
-        "aggregates"
+        "ready_mix"
       ]
     },
     {
@@ -513,20 +526,6 @@
       "priority": "medium",
       "business_lines": [
         "highway"
-      ]
-    },
-    {
-      "id": "3c7056f23431",
-      "title": "Pit project pursuer appeals permit disapproval",
-      "summary": "The project seeks to build out two new gravel pits that would remove 3 million cubic yards of material and generate between 40 and 80 truckloads a day.\nRead the story on VTDigger here:  Pit project pursuer appeals permit disapproval.",
-      "url": "https://vtdigger.org/2026/12/09/pit-project-pursuer-appeals-permit-disapproval/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-09",
-      "category": "funding",
-      "priority": "medium",
-      "business_lines": [
-        "aggregates"
       ]
     },
     {
