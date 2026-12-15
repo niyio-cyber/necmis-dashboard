@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14T02:12:47.787894Z",
+  "generated": "2026-12-15T08:03:28.457531Z",
   "summary": {
-    "total_opportunities": 24,
+    "total_opportunities": 25,
     "total_value_low": 1768404693,
     "total_value_high": 1768404693,
     "by_state": {
-      "VT": 2,
+      "VT": 3,
       "NH": 3,
-      "ME": 2,
-      "MA": 17,
+      "ME": 5,
+      "MA": 18,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 24,
-      "news": 4,
-      "funding": 0
+      "news": 8,
+      "funding": 1
     }
   },
   "dot_lettings": [
@@ -487,6 +487,90 @@
   ],
   "news": [
     {
+      "id": "a5586e88c1a8",
+      "title": "Denmark Select Board approves Poland Spring permit renewal with conditions",
+      "summary": "The water extraction renewal includes 16 requirements that range from monitoring to surety bonds to cover the cost of replacing residential wells.",
+      "url": "https://www.pressherald.com/2026/12/14/denmark-select-board-approves-poland-spring-permit-renewal-with-conditions/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-15",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "0dde5d7fb7bd",
+      "title": "Bangor man\u2019s bid to take back murder plea rests on dispute over how his 10-year-old son died",
+      "summary": "A newly unsealed court filing offers the first detailed look at how Joshua Smith\u2019s defense would challenge the state\u2019s case.",
+      "url": "https://www.bangordailynews.com/2026/12/15/bangor/bangor-police-courts/joshua-smith-bangor-murder-defense-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-15",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "ee2b12e14b5d",
+      "title": "At long last, a future comes knocking at Monson Developmental Center | The Republican Editorials",
+      "summary": "Development of this sort is what Gov. Maura Healey was envisioning two years ago when the state passed a $5.1 bond bill to support housing starts in Massachusetts.",
+      "url": "https://www.masslive.com/opinion/2026/12/at-long-last-a-future-comes-knocking-at-monson-developmental-center-the-republican-editorials.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-15",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "65cf86f8ceb7",
+      "title": "Vermont considered sending incarcerated women to Maine \u2014 and likely will take it up again",
+      "summary": "The possibility has been explored as Vermont deals with overcrowding as well as aging infrastructure at its only facility used to house women in state custody.\nRead the story on VTDigger here:  Vermont considered sending incarcerated women to Maine \u2014 and likely will take it up again.",
+      "url": "https://vtdigger.org/2026/12/14/vermont-considered-sending-incarcerated-women-to-maine-and-likely-will-take-it-up-again/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-14",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "2cb6372c226c",
+      "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer",
+      "summary": "SAN FRANCISCO (AP) \u2014 San Francisco police have not made an arrest but are promising a transparent investigation after an off-duty Customs and Border Protection officer shot and killed a woman following a road rage incident. Details about Friday\u2019s confrontation between the unnamed officer and Olivia",
+      "url": "https://www.bangordailynews.com/2026/12/14/nation/san-francisco-police-are-investigating-a-fatal-shooting-by-an-off-duty-border-patrol-officer/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-14",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "d25308614f9f",
+      "title": "A Lincolnville woman is missing",
+      "summary": "Marianne Buehler left her home at 2238 Atlantic Highway on foot with her dog.",
+      "url": "https://www.bangordailynews.com/2026/12/14/midcoast/midcoast-police-courts/marianne-buehler-lincolnville-missing/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-14",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "fe83cbc48676",
       "title": "Connecting the dots on Vermont\u2019s changing health care system",
       "summary": "VTDigger strives to bring you the most up-to-date information about changes to insurance, Medicaid and hospital costs.\nRead the story on VTDigger here:  Connecting the dots on Vermont\u2019s changing health care system.",
@@ -498,20 +582,6 @@
       "priority": "high",
       "business_lines": [
         "highway"
-      ]
-    },
-    {
-      "id": "c0262612439a",
-      "title": "Maternal healthcare in Maine requires careful intervention | Opinion",
-      "summary": "Four interlocking areas are ripe for the concrete policymaking that can pull us out of this crisis of access.",
-      "url": "https://www.pressherald.com/2026/12/13/maternal-healthcare-in-maine-requires-intervention-now-opinion/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-13",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "ready_mix"
       ]
     },
     {
