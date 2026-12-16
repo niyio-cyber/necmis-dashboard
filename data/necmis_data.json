@@ -1,84 +1,26 @@
 {
-  "generated": "2026-12-15T08:03:28.457531Z",
+  "generated": "2026-12-16T04:52:57.444764Z",
   "summary": {
-    "total_opportunities": 25,
-    "total_value_low": 1768404693,
-    "total_value_high": 1768404693,
+    "total_opportunities": 22,
+    "total_value_low": 1760943623,
+    "total_value_high": 1760943623,
     "by_state": {
-      "VT": 3,
+      "VT": 4,
       "NH": 3,
       "ME": 5,
-      "MA": 18,
+      "MA": 14,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 24,
+      "dot_letting": 21,
       "news": 8,
       "funding": 1
     }
   },
   "dot_lettings": [
-    {
-      "id": "9870bcbc82fa",
-      "state": "MA",
-      "project_id": "616473",
-      "description": "Crack Sealing and Pavement Preservation at Various Locations",
-      "cost_low": 2712150,
-      "cost_high": 2712150,
-      "cost_display": "$2.7M",
-      "ad_date": "2026-11-14",
-      "let_date": null,
-      "project_type": "Pavement - Surfacing",
-      "location": "District 2",
-      "district": 2,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616473",
-      "source": "MassDOT",
-      "business_lines": [
-        "hma"
-      ]
-    },
-    {
-      "id": "4782e168e65f",
-      "state": "MA",
-      "project_id": "616400",
-      "description": "Scheduled and Emergency Bridge Deck and Joint Repairs at Various Locations",
-      "cost_low": 1398920,
-      "cost_high": 1398920,
-      "cost_display": "$1.4M",
-      "ad_date": "2026-11-07",
-      "let_date": null,
-      "project_type": "Bridge - Deck Repairs",
-      "location": "District 5",
-      "district": 5,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616400",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway",
-        "ready_mix"
-      ]
-    },
-    {
-      "id": "23a714c84593",
-      "state": "MA",
-      "project_id": "616407",
-      "description": "Application of Reflectorized Pavement Markings at Various Locations (Excluding Nantucket)",
-      "cost_low": 3350000,
-      "cost_high": 3350000,
-      "cost_display": "$3.4M",
-      "ad_date": "2026-11-21",
-      "let_date": null,
-      "project_type": "Pavement Markings",
-      "location": "District 5",
-      "district": 5,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616407",
-      "source": "MassDOT",
-      "business_lines": [
-        "hma"
-      ]
-    },
     {
       "id": "0a087907cbf3",
       "state": "MA",
@@ -487,12 +429,40 @@
   ],
   "news": [
     {
-      "id": "a5586e88c1a8",
-      "title": "Denmark Select Board approves Poland Spring permit renewal with conditions",
-      "summary": "The water extraction renewal includes 16 requirements that range from monitoring to surety bonds to cover the cost of replacing residential wells.",
-      "url": "https://www.pressherald.com/2026/12/14/denmark-select-board-approves-poland-spring-permit-renewal-with-conditions/",
+      "id": "57dd90caa149",
+      "title": "High schools Tuesday: Gorham boys basketball gets past Biddeford",
+      "summary": "Brandon Levesque and Caden Gowler pace the Rams.",
+      "url": "https://www.pressherald.com/2026/12/15/high-schools-tuesday-gorham-boys-basketball-gets-past-biddeford/",
       "source": "Portland Press Herald",
       "state": "ME",
+      "date": "2026-12-16",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "5243c75ff9d1",
+      "title": "Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted",
+      "summary": "A federal judge\u2019s chastisement in a case involving voting rights was raised during the public hearing for Matthew Broadhead\u2019s nomination to be a superior court judge.\nThe post Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/15/ayottes-nominees-to-superior-court-posts-praised-and-faulted/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-16",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "c5f1a30fc8ea",
+      "title": "Vermont\u2019s merger committees already have a roadmap",
+      "summary": "The voluntary merger process gives communities a chance to determine their own future. What they accomplish may determine how long the process stays voluntary.\nRead the story on VTDigger here:  Vermont\u2019s merger committees already have a roadmap.",
+      "url": "https://vtdigger.org/2026/12/15/opinion-vermonts-merger-committees-already-have-a-roadmap/",
+      "source": "VTDigger",
+      "state": "VT",
       "date": "2026-12-15",
       "category": "news",
       "priority": "medium",
@@ -501,11 +471,11 @@
       ]
     },
     {
-      "id": "0dde5d7fb7bd",
-      "title": "Bangor man\u2019s bid to take back murder plea rests on dispute over how his 10-year-old son died",
-      "summary": "A newly unsealed court filing offers the first detailed look at how Joshua Smith\u2019s defense would challenge the state\u2019s case.",
-      "url": "https://www.bangordailynews.com/2026/12/15/bangor/bangor-police-courts/joshua-smith-bangor-murder-defense-joam40zk0w/",
-      "source": "Bangor Daily News",
+      "id": "a0d4a4d09daf",
+      "title": "2 hurt when tractor-trailer sideswipes vehicles, dumps load on Livermore bridge on Route 4, officials say",
+      "summary": "The bridge over the Androscoggin River was closed to all but tractor-trailers and school buses Tuesday afternoon.",
+      "url": "https://www.pressherald.com/2026/12/15/2-hurt-when-tractor-trailer-sideswipes-vehicles-dumps-load-on-livermore-bridge-on-route-4-officials-say/",
+      "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-15",
       "category": "news",
@@ -515,15 +485,29 @@
       ]
     },
     {
-      "id": "ee2b12e14b5d",
-      "title": "At long last, a future comes knocking at Monson Developmental Center | The Republican Editorials",
-      "summary": "Development of this sort is what Gov. Maura Healey was envisioning two years ago when the state passed a $5.1 bond bill to support housing starts in Massachusetts.",
-      "url": "https://www.masslive.com/opinion/2026/12/at-long-last-a-future-comes-knocking-at-monson-developmental-center-the-republican-editorials.html",
-      "source": "MassLive",
-      "state": "MA",
+      "id": "7cf1026fc61b",
+      "title": "Biddeford overtakes Cheverus in Varsity Maine girls basketball poll",
+      "summary": "A decisive win over another top-five team pushed the Tigers past the Stags into the top spot in the rankings.",
+      "url": "https://www.pressherald.com/2026/12/15/biddeford-overtakes-cheverus-in-varsity-maine-girls-basketball-poll/",
+      "source": "Portland Press Herald",
+      "state": "ME",
       "date": "2026-12-15",
-      "category": "funding",
-      "priority": "medium",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "dd7310a5c9d1",
+      "title": "California governor\u2019s mass clemency bid hits a snag at the state Supreme Court",
+      "summary": "Outgoing California Gov. Gavin Newsom\u2019s push to commute the sentences of all 548 people on the state\u2019s death row \u2014 a move that would mark the largest mass clemency in American history \u2014 has run into a last-minute snag at the state\u2019s Supreme Court, creating what legal experts say is an unprecedented",
+      "url": "https://www.bangordailynews.com/2026/12/15/nation/california-governors-mass-clemency-bid-hits-a-snag-at-the-state-supreme-court/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-15",
+      "category": "news",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -535,34 +519,6 @@
       "url": "https://vtdigger.org/2026/12/14/vermont-considered-sending-incarcerated-women-to-maine-and-likely-will-take-it-up-again/",
       "source": "VTDigger",
       "state": "VT",
-      "date": "2026-12-14",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "2cb6372c226c",
-      "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer",
-      "summary": "SAN FRANCISCO (AP) \u2014 San Francisco police have not made an arrest but are promising a transparent investigation after an off-duty Customs and Border Protection officer shot and killed a woman following a road rage incident. Details about Friday\u2019s confrontation between the unnamed officer and Olivia",
-      "url": "https://www.bangordailynews.com/2026/12/14/nation/san-francisco-police-are-investigating-a-fatal-shooting-by-an-off-duty-border-patrol-officer/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-14",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "d25308614f9f",
-      "title": "A Lincolnville woman is missing",
-      "summary": "Marianne Buehler left her home at 2238 Atlantic Highway on foot with her dog.",
-      "url": "https://www.bangordailynews.com/2026/12/14/midcoast/midcoast-police-courts/marianne-buehler-lincolnville-missing/",
-      "source": "Bangor Daily News",
-      "state": "ME",
       "date": "2026-12-14",
       "category": "news",
       "priority": "high",
@@ -594,20 +550,6 @@
       "date": "2026-12-11",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "891628efcdae",
-      "title": "U.S. Sen. Jeanne Shaheen Bids Farewell, Urges \u2018Compromise\u2019 To Get Things Done",
-      "summary": "Jeanne Shaheen, the first woman to be both a U.S. Senator and Governor in the nation, bid farewell from the U.S. Senate Floor in Washington, Wednesday, her last official act.\nThe post U.S. Sen. Jeanne Shaheen Bids Farewell, Urges \u2018Compromise\u2019 To Get Things Done appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/12/09/u-s-sen-jeanne-shaheen-bids-farewell-and-urges-compromise-to-get-things-done/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-09",
-      "category": "news",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
