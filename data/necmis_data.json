@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T20:04:33.859190Z",
+  "generated": "2026-12-17T16:58:22.472854Z",
   "summary": {
     "total_opportunities": 23,
     "total_value_low": 1760943623,
     "total_value_high": 1760943623,
     "by_state": {
-      "VT": 3,
-      "NH": 3,
+      "VT": 2,
+      "NH": 1,
       "ME": 3,
-      "MA": 14,
+      "MA": 15,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,7 +16,7 @@
     },
     "by_category": {
       "dot_letting": 21,
-      "news": 4,
+      "news": 2,
       "funding": 2
     }
   },
@@ -429,27 +429,13 @@
   ],
   "news": [
     {
-      "id": "1fd5f80bbc75",
-      "title": "Portland\u2019s municipal organist gives his final concert on the Kotzschmar Organ",
-      "summary": "James Kennerley, who has been the city's municipal organist since 2017, will perform a Christmas concert on the famed organ Dec. 22.",
-      "url": "https://www.pressherald.com/2026/12/16/portlands-municipal-organist-gives-his-final-concert-on-the-kotzschmar-organ/",
+      "id": "d8e1102fb416",
+      "title": "Jay data center could expand beyond 80 megawatts, company CEO hopes",
+      "summary": "Franklin County commissioners voted to send Gov.-elect Hannah Pingree a letter backing the $1 billion redevelopment, even as the company leader said regulatory uncertainty remains the biggest obstacle.",
+      "url": "https://www.pressherald.com/2026/12/17/jay-data-center-could-expand-beyond-80-megawatts-company-ceo-says/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-16",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "hma"
-      ]
-    },
-    {
-      "id": "7913d3443a3e",
-      "title": "Poland Spring permit renewed amid drought concerns",
-      "summary": "Poland Spring can extract more than 105 million gallons of water annually from its Cold Spring property.",
-      "url": "https://www.bangordailynews.com/2026/12/16/central-maine/central-maine-government/poland-spring-permit-renewed-drought-concerns/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "category": "funding",
       "priority": "medium",
       "business_lines": [
@@ -457,13 +443,27 @@
       ]
     },
     {
-      "id": "5243c75ff9d1",
-      "title": "Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted",
-      "summary": "A federal judge\u2019s chastisement in a case involving voting rights was raised during the public hearing for Matthew Broadhead\u2019s nomination to be a superior court judge.\nThe post Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/12/15/ayottes-nominees-to-superior-court-posts-praised-and-faulted/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-16",
+      "id": "9293f253a924",
+      "title": "Three Rivers Kiwanis Christmas dinner",
+      "summary": "MILO \u2014 Three Rivers Kiwanis, located at 15 Harris Pond Road, will hold the annual community Christmas dinner at noon on Friday, Dec. 25. Come join your neighbors, family and friends for a baked ham dinner with all the fixings. The dinner is free but donations are accepted. Please call Leslie at 207-",
+      "url": "https://www.bangordailynews.com/2026/12/17/bdn-maine/three-rivers-kiwanis-christmas-dinner-3/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-17",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "d5ac8d49aeca",
+      "title": "93 new senior apartments coming to Worcester's Grove St. \u2014 with a new $18.6M in financing",
+      "summary": "MassDevelopment issued an $18.6M tax-exempt bond to help fund the first phase of a senior housing redevelopment in Worcester.",
+      "url": "https://www.masslive.com/centralmass/2026/12/project-for-93-new-senior-apartments-in-worcester-gets-186m-boost.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-17",
       "category": "funding",
       "priority": "medium",
       "business_lines": [
@@ -478,34 +478,6 @@
       "source": "VTDigger",
       "state": "VT",
       "date": "2026-12-15",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "65cf86f8ceb7",
-      "title": "Vermont considered sending incarcerated women to Maine \u2014 and likely will take it up again",
-      "summary": "The possibility has been explored as Vermont deals with overcrowding as well as aging infrastructure at its only facility used to house women in state custody.\nRead the story on VTDigger here:  Vermont considered sending incarcerated women to Maine \u2014 and likely will take it up again.",
-      "url": "https://vtdigger.org/2026/12/14/vermont-considered-sending-incarcerated-women-to-maine-and-likely-will-take-it-up-again/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-14",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "6fa1b662a76e",
-      "title": "Bill Would Study Forest Carbon Capture and Development of AI Data Centers",
-      "summary": "A study of New Hampshire's private forests being used to offset carbon emissions and how they could be used by AI data centers is part of a bill that legislators will consider in the coming year.\nThe post Bill Would Study Forest Carbon Capture and Development of AI Data Centers appeared first on InD",
-      "url": "https://indepthnh.org/2026/12/11/bill-would-study-forest-carbon-capture-and-development-of-ai-data-centers/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-11",
       "category": "news",
       "priority": "medium",
       "business_lines": [
