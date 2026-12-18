@@ -1,46 +1,26 @@
 {
-  "generated": "2026-12-17T16:58:22.472854Z",
+  "generated": "2026-12-18T16:30:58.918544Z",
   "summary": {
-    "total_opportunities": 23,
-    "total_value_low": 1760943623,
-    "total_value_high": 1760943623,
+    "total_opportunities": 22,
+    "total_value_low": 1657893623,
+    "total_value_high": 1657893623,
     "by_state": {
-      "VT": 2,
-      "NH": 1,
-      "ME": 3,
-      "MA": 15,
+      "VT": 3,
+      "NH": 3,
+      "ME": 5,
+      "MA": 14,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 21,
-      "news": 2,
+      "dot_letting": 20,
+      "news": 7,
       "funding": 2
     }
   },
   "dot_lettings": [
-    {
-      "id": "0a087907cbf3",
-      "state": "MA",
-      "project_id": "607349",
-      "description": "Bridge Replacement, N-24-004=P-05-008, Route 3 (NB & SB) over North River Design-Build",
-      "cost_low": 103050000,
-      "cost_high": 103050000,
-      "cost_display": "$103.0M",
-      "ad_date": "2026-07-11",
-      "let_date": null,
-      "project_type": "Bridge - Construction",
-      "location": "Marshfield - Norwell - Pembroke",
-      "district": 5,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=607349",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway",
-        "ready_mix"
-      ]
-    },
     {
       "id": "2cd28e5346b1",
       "state": "MA",
@@ -429,56 +409,126 @@
   ],
   "news": [
     {
-      "id": "d8e1102fb416",
-      "title": "Jay data center could expand beyond 80 megawatts, company CEO hopes",
-      "summary": "Franklin County commissioners voted to send Gov.-elect Hannah Pingree a letter backing the $1 billion redevelopment, even as the company leader said regulatory uncertainty remains the biggest obstacle.",
-      "url": "https://www.pressherald.com/2026/12/17/jay-data-center-could-expand-beyond-80-megawatts-company-ceo-says/",
+      "id": "4fc1180f9bdf",
+      "title": "Former Dike-Newell site is likely spot for new Bath elementary school",
+      "summary": "The project topped the most recent state list of school construction priorities.",
+      "url": "https://www.pressherald.com/2026/12/18/former-dike-newell-site-is-likely-spot-for-new-bath-elementary-school/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-17",
-      "category": "funding",
+      "date": "2026-12-18",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "9293f253a924",
-      "title": "Three Rivers Kiwanis Christmas dinner",
-      "summary": "MILO \u2014 Three Rivers Kiwanis, located at 15 Harris Pond Road, will hold the annual community Christmas dinner at noon on Friday, Dec. 25. Come join your neighbors, family and friends for a baked ham dinner with all the fixings. The dinner is free but donations are accepted. Please call Leslie at 207-",
-      "url": "https://www.bangordailynews.com/2026/12/17/bdn-maine/three-rivers-kiwanis-christmas-dinner-3/",
+      "id": "e9cf3fbc42e8",
+      "title": "Helping women stay strong as they age is good for Maine | Letter",
+      "summary": "I\u2019m grateful to Senate President Mattie Daughtry for sharing her story on Dec. 15 (\u201cShe leads the Maine Senate. She\u2019s struggling with healthcare, too\u201d). Months of waiting, symptoms brushed aside, no one connecting the dots: too many women know that experience, and it doesn\u2019t end with our reproductiv",
+      "url": "https://www.pressherald.com/2026/12/18/helping-women-stay-strong-as-they-age-is-good-for-maine-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-18",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "39ccee4c366a",
+      "title": "Maine\u2019s towns and organizations need to tighten up | Letter",
+      "summary": "Recent news stories should send a chill down municipal spines.",
+      "url": "https://www.pressherald.com/2026/12/18/maines-towns-and-organizations-need-to-tighten-up-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-18",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "0ca10b7dea3d",
+      "title": "Language project bridges differences between Maine and Canada",
+      "summary": "The partnership\u00a0comes at a time of fraught relations between the U.S. and Canada.",
+      "url": "https://www.bangordailynews.com/2026/12/18/aroostook/aroostook-culture/madawaska-maine-cegep-de-la-pocatiere-letter-writing-exchange/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "category": "news",
-      "priority": "medium",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "d5ac8d49aeca",
-      "title": "93 new senior apartments coming to Worcester's Grove St. \u2014 with a new $18.6M in financing",
-      "summary": "MassDevelopment issued an $18.6M tax-exempt bond to help fund the first phase of a senior housing redevelopment in Worcester.",
-      "url": "https://www.masslive.com/centralmass/2026/12/project-for-93-new-senior-apartments-in-worcester-gets-186m-boost.html",
+      "id": "9c1fda0b0f6e",
+      "title": "Mass. man pleads guilty to threatening FBI director's girlfriend",
+      "summary": "A Cambridge man pleaded guilty this week to sending a threatening email to FBI Director Kash Patel's girlfriend earlier this year.",
+      "url": "https://www.masslive.com/news/2026/12/mass-man-pleads-guilty-to-threatening-fbi-directors-girlfriend-over-email.html",
       "source": "MassLive",
       "state": "MA",
+      "date": "2026-12-18",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "5a7812d266ce",
+      "title": "Hardwick town vote may decide hazardous Jackson Dam future",
+      "summary": "The dam\u2019s failure would result in property loss and severe damage to infrastructure downstream.\nRead the story on VTDigger here:  Hardwick town vote may decide hazardous Jackson Dam future.",
+      "url": "https://vtdigger.org/2026/12/17/hardwick-town-vote-may-decide-hazardous-jackson-dam-future/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-17",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "465130f7ec72",
+      "title": "Middlebury housing development gets first go-ahead of new infrastructure program",
+      "summary": "Officials estimate the Community and Housing Infrastructure Program, better known as CHIP, could unleash $2 billion in infrastructure spending over the next decade. \nRead the story on VTDigger here:  Middlebury housing development gets first go-ahead of new infrastructure program.",
+      "url": "https://vtdigger.org/2026/12/17/middlebury-housing-development-gets-first-go-ahead-of-new-infrastructure-program/",
+      "source": "VTDigger",
+      "state": "VT",
       "date": "2026-12-17",
       "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "58b76bfd498d",
+      "title": "Council Updated on Cannon, Laconia State School Sale, Weatherization Program and YDC Settlement",
+      "summary": "Executive Councilors got an update on a new weatherization program, progress to curb violence at the Sununu Youth Services Center in Manchester, a discussion from the settlement fund administrator for victims of abuse at the former Youth Development Center, and an update on what is happening to sell",
+      "url": "https://indepthnh.org/2026/12/16/council-updated-on-cannon-laconia-state-school-sale-weatherization-program-and-ydc-settlement/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-16",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "c5f1a30fc8ea",
-      "title": "Vermont\u2019s merger committees already have a roadmap",
-      "summary": "The voluntary merger process gives communities a chance to determine their own future. What they accomplish may determine how long the process stays voluntary.\nRead the story on VTDigger here:  Vermont\u2019s merger committees already have a roadmap.",
-      "url": "https://vtdigger.org/2026/12/15/opinion-vermonts-merger-committees-already-have-a-roadmap/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-15",
-      "category": "news",
+      "id": "5243c75ff9d1",
+      "title": "Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted",
+      "summary": "A federal judge\u2019s chastisement in a case involving voting rights was raised during the public hearing for Matthew Broadhead\u2019s nomination to be a superior court judge.\nThe post Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/15/ayottes-nominees-to-superior-court-posts-praised-and-faulted/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-16",
+      "category": "funding",
       "priority": "medium",
       "business_lines": [
         "highway"
