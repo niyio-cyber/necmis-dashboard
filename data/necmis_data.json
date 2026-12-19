@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-18T16:30:58.918544Z",
+  "generated": "2026-12-19T15:38:04.475909Z",
   "summary": {
-    "total_opportunities": 22,
-    "total_value_low": 1657893623,
-    "total_value_high": 1657893623,
+    "total_opportunities": 32,
+    "total_value_low": 1726743456,
+    "total_value_high": 1726743456,
     "by_state": {
-      "VT": 3,
-      "NH": 3,
+      "VT": 4,
+      "NH": 2,
       "ME": 5,
-      "MA": 14,
+      "MA": 22,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 20,
-      "news": 7,
-      "funding": 2
+      "dot_letting": 29,
+      "news": 5,
+      "funding": 3
     }
   },
   "dot_lettings": [
@@ -233,6 +233,121 @@
       ]
     },
     {
+      "id": "f4b7bf34dd0c",
+      "state": "MA",
+      "project_id": "612143",
+      "description": "Bridge Replacement, A-09-015, Tewksbury Street over CSX Railroad",
+      "cost_low": 9651691,
+      "cost_high": 9651691,
+      "cost_display": "$9.7M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Bridge - Construction",
+      "location": "Andover",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=612143",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "d8af6fb953b9",
+      "state": "MA",
+      "project_id": "616480",
+      "description": "Scheduled & Emergency Tree Removal, Tree Trimming and Sight Distance Improvements at Various Locations",
+      "cost_low": 3115000,
+      "cost_high": 3115000,
+      "cost_display": "$3.1M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Tree Trimming, Maintenance and Removal",
+      "location": "District 4",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616480",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "bf716fbd386d",
+      "state": "MA",
+      "project_id": "616413",
+      "description": "Scheduled and Emergency Drainage and Erosion Repairs at Various Locations",
+      "cost_low": 1860635,
+      "cost_high": 1860635,
+      "cost_display": "$1.9M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Drainage, Highway - Construction",
+      "location": "District 5",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616413",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "cf5a3d28bee2",
+      "state": "MA",
+      "project_id": "616419",
+      "description": "Salt Storage Shed Improvements and Structural Repairs at Various Locations",
+      "cost_low": 2000000,
+      "cost_high": 2000000,
+      "cost_display": "$2.0M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "DCAMM-General Building Construction",
+      "location": "District 5",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616419",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "d755fca82294",
+      "state": "MA",
+      "project_id": "616490",
+      "description": "Bridge Painting, P-13-039 (491 & 492), Route 3 over Herring Pond Road",
+      "cost_low": 778780,
+      "cost_high": 778780,
+      "cost_display": "$779K",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Painting - Structural",
+      "location": "Plymouth",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616490",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "870573be38bd",
+      "state": "MA",
+      "project_id": "609532",
+      "description": "Targeted Safety Improvements and Related Work on Broadway, from Williams Street to City Hall Avenue",
+      "cost_low": 15317146,
+      "cost_high": 15317146,
+      "cost_display": "$15.3M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Highway - Construction",
+      "location": "Chelsea",
+      "district": 6,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=609532",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "c75c28f077ba",
       "state": "MA",
       "project_id": "613382",
@@ -250,6 +365,65 @@
       "business_lines": [
         "highway",
         "hma"
+      ]
+    },
+    {
+      "id": "0be240e3ba3e",
+      "state": "MA",
+      "project_id": "616474",
+      "description": "Scheduled and Emergency Pavement Repairs at Various Locations",
+      "cost_low": 7582034,
+      "cost_high": 7582034,
+      "cost_display": "$7.6M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "District 2",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616474",
+      "source": "MassDOT",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "af9154adab7d",
+      "state": "MA",
+      "project_id": "616290",
+      "description": "Guide and Traffic Sign Replacement on a Section of Route 2",
+      "cost_low": 1361205,
+      "cost_high": 1361205,
+      "cost_display": "$1.4M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Signing - Structural",
+      "location": "Arlington - Belmont - Lexington - Lincoln",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616290",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "354aa9004000",
+      "state": "MA",
+      "project_id": "600935",
+      "description": "Bridge Replacements, H-21-014, Route 141 (Appleton Street) over Second Level Canal & H-21-020 over First Level Canal",
+      "cost_low": 27183342,
+      "cost_high": 27183342,
+      "cost_display": "$27.2M",
+      "ad_date": "2026-12-19",
+      "let_date": null,
+      "project_type": "Bridge - Construction",
+      "location": "Holyoke",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=600935",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "ready_mix"
       ]
     },
     {
@@ -409,10 +583,38 @@
   ],
   "news": [
     {
-      "id": "4fc1180f9bdf",
-      "title": "Former Dike-Newell site is likely spot for new Bath elementary school",
-      "summary": "The project topped the most recent state list of school construction priorities.",
-      "url": "https://www.pressherald.com/2026/12/18/former-dike-newell-site-is-likely-spot-for-new-bath-elementary-school/",
+      "id": "374ff1c5dac2",
+      "title": "High schools Friday: Biddeford girls basketball holds off South Portland",
+      "summary": "The unbeaten Tigers survive a late comeback bid by the Red Riots.",
+      "url": "https://www.pressherald.com/2026/12/18/high-schools-friday-biddeford-girls-basketball-holds-off-south-portland/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-19",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "4ce98da39775",
+      "title": "Virginia mystery buyer outbids local nonprofit for the sale of the former federal building and post office in Montpelier",
+      "summary": "U.S. Sen. Peter Welch wrote that the Trump administration\u2019s decision to back an out-of-state bidder over a local option was \u201cbeyond alarming.\u201d\nRead the story on VTDigger here:  Virginia mystery buyer outbids local nonprofit for the sale of the former federal building and post office in Montpelier.",
+      "url": "https://vtdigger.org/2026/12/18/virginia-mystery-buyer-outbids-local-nonprofit-for-the-sale-of-the-former-federal-building-and-post-office-in-montpelier/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-18",
+      "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "f9cdac6dec44",
+      "title": "What to do if you\u2019re stuck on the road in a Maine winter storm",
+      "summary": "Experts say planning ahead can make the difference in an emergency.",
+      "url": "https://www.pressherald.com/2026/12/18/what-to-do-if-youre-stuck-on-the-road-in-a-maine-winter-storm/",
       "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-18",
@@ -423,57 +625,29 @@
       ]
     },
     {
-      "id": "e9cf3fbc42e8",
-      "title": "Helping women stay strong as they age is good for Maine | Letter",
-      "summary": "I\u2019m grateful to Senate President Mattie Daughtry for sharing her story on Dec. 15 (\u201cShe leads the Maine Senate. She\u2019s struggling with healthcare, too\u201d). Months of waiting, symptoms brushed aside, no one connecting the dots: too many women know that experience, and it doesn\u2019t end with our reproductiv",
-      "url": "https://www.pressherald.com/2026/12/18/helping-women-stay-strong-as-they-age-is-good-for-maine-letter/",
+      "id": "cdc13d5674b2",
+      "title": "Biddeford receives $14K from federal government for expenses after ICE shooting",
+      "summary": "The payment will cover costs of services provided by the city, including security during protests, after an agent shot and killed Johan Sebasti\u00e1n Dur\u00e1n Guerrero in July.",
+      "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
       "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-18",
-      "category": "news",
+      "category": "funding",
       "priority": "high",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "39ccee4c366a",
-      "title": "Maine\u2019s towns and organizations need to tighten up | Letter",
-      "summary": "Recent news stories should send a chill down municipal spines.",
-      "url": "https://www.pressherald.com/2026/12/18/maines-towns-and-organizations-need-to-tighten-up-letter/",
+      "id": "4255384648eb",
+      "title": "Windham police respond to River Road after firearm discharges, injuring 1",
+      "summary": "There does not appear to be an ongoing threat to the public, police said.",
+      "url": "https://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
       "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-18",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "0ca10b7dea3d",
-      "title": "Language project bridges differences between Maine and Canada",
-      "summary": "The partnership\u00a0comes at a time of fraught relations between the U.S. and Canada.",
-      "url": "https://www.bangordailynews.com/2026/12/18/aroostook/aroostook-culture/madawaska-maine-cegep-de-la-pocatiere-letter-writing-exchange/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-18",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "9c1fda0b0f6e",
-      "title": "Mass. man pleads guilty to threatening FBI director's girlfriend",
-      "summary": "A Cambridge man pleaded guilty this week to sending a threatening email to FBI Director Kash Patel's girlfriend earlier this year.",
-      "url": "https://www.masslive.com/news/2026/12/mass-man-pleads-guilty-to-threatening-fbi-directors-girlfriend-over-email.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-18",
-      "category": "news",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -515,20 +689,6 @@
       "state": "NH",
       "date": "2026-12-16",
       "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "5243c75ff9d1",
-      "title": "Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted",
-      "summary": "A federal judge\u2019s chastisement in a case involving voting rights was raised during the public hearing for Matthew Broadhead\u2019s nomination to be a superior court judge.\nThe post Ayotte\u2019s Nominees to Superior Court Posts Praised and Faulted appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/12/15/ayottes-nominees-to-superior-court-posts-praised-and-faulted/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-16",
-      "category": "funding",
       "priority": "medium",
       "business_lines": [
         "highway"
