@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-19T15:38:04.475909Z",
+  "generated": "2026-12-20T15:53:20.066026Z",
   "summary": {
-    "total_opportunities": 32,
+    "total_opportunities": 31,
     "total_value_low": 1726743456,
     "total_value_high": 1726743456,
     "by_state": {
-      "VT": 4,
-      "NH": 2,
-      "ME": 5,
+      "VT": 5,
+      "NH": 1,
+      "ME": 1,
       "MA": 22,
       "NY": 1,
       "RI": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 29,
-      "news": 5,
-      "funding": 3
+      "news": 2,
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -583,15 +583,15 @@
   ],
   "news": [
     {
-      "id": "374ff1c5dac2",
-      "title": "High schools Friday: Biddeford girls basketball holds off South Portland",
-      "summary": "The unbeaten Tigers survive a late comeback bid by the Red Riots.",
-      "url": "https://www.pressherald.com/2026/12/18/high-schools-friday-biddeford-girls-basketball-holds-off-south-portland/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-19",
+      "id": "9818cf0eb501",
+      "title": "State to roll out pilot program to explore renewable diesel fuel",
+      "summary": "A new pilot program aims to test the viability of bringing renewable diesel to Vermont companies and municipalities.\nRead the story on VTDigger here:  State to roll out pilot program to explore renewable diesel fuel.",
+      "url": "https://vtdigger.org/2026/12/20/state-to-roll-out-pilot-program-to-explore-renewable-diesel-fuel/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-20",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -606,48 +606,6 @@
       "date": "2026-12-18",
       "category": "funding",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "f9cdac6dec44",
-      "title": "What to do if you\u2019re stuck on the road in a Maine winter storm",
-      "summary": "Experts say planning ahead can make the difference in an emergency.",
-      "url": "https://www.pressherald.com/2026/12/18/what-to-do-if-youre-stuck-on-the-road-in-a-maine-winter-storm/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-18",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "cdc13d5674b2",
-      "title": "Biddeford receives $14K from federal government for expenses after ICE shooting",
-      "summary": "The payment will cover costs of services provided by the city, including security during protests, after an agent shot and killed Johan Sebasti\u00e1n Dur\u00e1n Guerrero in July.",
-      "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-18",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4255384648eb",
-      "title": "Windham police respond to River Road after firearm discharges, injuring 1",
-      "summary": "There does not appear to be an ongoing threat to the public, police said.",
-      "url": "https://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-18",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -676,20 +634,6 @@
       "date": "2026-12-17",
       "category": "funding",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "58b76bfd498d",
-      "title": "Council Updated on Cannon, Laconia State School Sale, Weatherization Program and YDC Settlement",
-      "summary": "Executive Councilors got an update on a new weatherization program, progress to curb violence at the Sununu Youth Services Center in Manchester, a discussion from the settlement fund administrator for victims of abuse at the former Youth Development Center, and an update on what is happening to sell",
-      "url": "https://indepthnh.org/2026/12/16/council-updated-on-cannon-laconia-state-school-sale-weatherization-program-and-ydc-settlement/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-16",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
