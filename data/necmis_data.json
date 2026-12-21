@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-20T15:53:20.066026Z",
+  "generated": "2026-12-21T19:58:34.259385Z",
   "summary": {
-    "total_opportunities": 31,
+    "total_opportunities": 32,
     "total_value_low": 1726743456,
     "total_value_high": 1726743456,
     "by_state": {
       "VT": 5,
       "NH": 1,
-      "ME": 1,
+      "ME": 5,
       "MA": 22,
       "NY": 1,
       "RI": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 29,
-      "news": 2,
-      "funding": 2
+      "news": 5,
+      "funding": 3
     }
   },
   "dot_lettings": [
@@ -582,6 +582,62 @@
     }
   ],
   "news": [
+    {
+      "id": "d96ab875c7be",
+      "title": "Scarborough Town Council leans toward closing Scottow Hill Road",
+      "summary": "The council on Jan. 6 will make a final decision on whether to replace the failed culverts or restore the brook and close the road.",
+      "url": "https://www.pressherald.com/2026/12/21/scarborough-town-council-leans-towards-closing-scottow-hill-road/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "7f35e50d2aac",
+      "title": "It\u2019s up to Maine towns to restrict where sex offenders can live. Many don\u2019t.",
+      "summary": "Municipalities can choose to adopt ordinances that prevent sex offenders from living within 750 feet of schools and parks.",
+      "url": "https://www.pressherald.com/2026/12/21/its-up-to-maine-towns-to-restrict-where-sex-offenders-can-live-many-dont/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "007d4a9a42b7",
+      "title": "Americans keep traveling despite a costly year for flights and road trips",
+      "summary": "Holiday travel demand within the U.S. is expected to hold up at the end of a bumpy year for the travel industry and travelers alike. AAA projects nearly 121.5 million people will travel at least 50 miles (80 kilometers) from home between Wednesday and Jan. 3, about 60,000 fewer than the record numbe",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/americans-keep-traveling-despite-a-costly-year-for-flights-and-road-trips/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "9198bb0def02",
+      "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
+      "summary": "SALT LAKE CITY (AP) \u2014 Lance Henriksen, the intense and versatile character actor with a gravelly voice and sunken cheeks known for playing the android Bishop in several \u201cAlien\u201d movies, an LAPD homicide detective in \u201cThe Terminator\u201d and a former FBI agent in the series \u201cMillennium,\u201d has died. He was",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "aggregates"
+      ]
+    },
     {
       "id": "9818cf0eb501",
       "title": "State to roll out pilot program to explore renewable diesel fuel",
