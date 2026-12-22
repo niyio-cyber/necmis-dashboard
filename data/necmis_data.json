@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T19:58:34.259385Z",
+  "generated": "2026-12-22T17:44:52.715887Z",
   "summary": {
-    "total_opportunities": 32,
+    "total_opportunities": 29,
     "total_value_low": 1726743456,
     "total_value_high": 1726743456,
     "by_state": {
-      "VT": 5,
+      "VT": 2,
       "NH": 1,
       "ME": 5,
       "MA": 22,
@@ -17,7 +17,7 @@
     "by_category": {
       "dot_letting": 29,
       "news": 5,
-      "funding": 3
+      "funding": 0
     }
   },
   "dot_lettings": [
@@ -583,13 +583,13 @@
   ],
   "news": [
     {
-      "id": "d96ab875c7be",
-      "title": "Scarborough Town Council leans toward closing Scottow Hill Road",
-      "summary": "The council on Jan. 6 will make a final decision on whether to replace the failed culverts or restore the brook and close the road.",
-      "url": "https://www.pressherald.com/2026/12/21/scarborough-town-council-leans-towards-closing-scottow-hill-road/",
+      "id": "4e0a356e8e81",
+      "title": "New construction Falmouth home stands out for its craftsmanship and thoughtful design",
+      "summary": "The five-bedroom home on Blackstrap Road pairs warm wood finishes and custom built-ins with a kitchen built for gathering, a finished walkout level and easy access to Highland Lake.",
+      "url": "https://www.pressherald.com/2026/12/22/new-construction-falmouth-home-stands-out-for-its-craftsmanship-and-thoughtful-design/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -597,45 +597,45 @@
       ]
     },
     {
-      "id": "7f35e50d2aac",
-      "title": "It\u2019s up to Maine towns to restrict where sex offenders can live. Many don\u2019t.",
-      "summary": "Municipalities can choose to adopt ordinances that prevent sex offenders from living within 750 feet of schools and parks.",
-      "url": "https://www.pressherald.com/2026/12/21/its-up-to-maine-towns-to-restrict-where-sex-offenders-can-live-many-dont/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-21",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "007d4a9a42b7",
-      "title": "Americans keep traveling despite a costly year for flights and road trips",
-      "summary": "Holiday travel demand within the U.S. is expected to hold up at the end of a bumpy year for the travel industry and travelers alike. AAA projects nearly 121.5 million people will travel at least 50 miles (80 kilometers) from home between Wednesday and Jan. 3, about 60,000 fewer than the record numbe",
-      "url": "https://www.bangordailynews.com/2026/12/21/nation/americans-keep-traveling-despite-a-costly-year-for-flights-and-road-trips/",
+      "id": "b0bedb5d2ce6",
+      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "summary": "SEATTLE (AP) \u2014 Transportation officials prepared the nation\u2019s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make for a dark, cold Christmas. The surprise snowstorm that brought Seat",
+      "url": "https://www.bangordailynews.com/2026/12/22/nation/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-21",
-      "category": "funding",
+      "date": "2026-12-22",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "4f46d5ba846f",
+      "title": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
+      "summary": "Municipal leaders had pled with Knox County officials to reconsider the tax hike.",
+      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-22",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "9198bb0def02",
-      "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
-      "summary": "SALT LAKE CITY (AP) \u2014 Lance Henriksen, the intense and versatile character actor with a gravelly voice and sunken cheeks known for playing the android Bishop in several \u201cAlien\u201d movies, an LAPD homicide detective in \u201cThe Terminator\u201d and a former FBI agent in the series \u201cMillennium,\u201d has died. He was",
-      "url": "https://www.bangordailynews.com/2026/12/21/nation/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86/",
+      "id": "d8b9a01cb27d",
+      "title": "Tractor-trailer crashes after losing control on slushy Maine road",
+      "summary": "The driver began to slide out at a curve but overcorrected, causing the tractor-trailer to jackknife.",
+      "url": "https://www.bangordailynews.com/2026/12/22/central-maine/central-maine-police-courts/new-sharon-maine-mile-hill-road-tractor-trailer-crash-slush/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "news",
       "priority": "medium",
       "business_lines": [
-        "aggregates"
+        "highway"
       ]
     },
     {
@@ -648,48 +648,6 @@
       "date": "2026-12-20",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "4ce98da39775",
-      "title": "Virginia mystery buyer outbids local nonprofit for the sale of the former federal building and post office in Montpelier",
-      "summary": "U.S. Sen. Peter Welch wrote that the Trump administration\u2019s decision to back an out-of-state bidder over a local option was \u201cbeyond alarming.\u201d\nRead the story on VTDigger here:  Virginia mystery buyer outbids local nonprofit for the sale of the former federal building and post office in Montpelier.",
-      "url": "https://vtdigger.org/2026/12/18/virginia-mystery-buyer-outbids-local-nonprofit-for-the-sale-of-the-former-federal-building-and-post-office-in-montpelier/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-18",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "5a7812d266ce",
-      "title": "Hardwick town vote may decide hazardous Jackson Dam future",
-      "summary": "The dam\u2019s failure would result in property loss and severe damage to infrastructure downstream.\nRead the story on VTDigger here:  Hardwick town vote may decide hazardous Jackson Dam future.",
-      "url": "https://vtdigger.org/2026/12/17/hardwick-town-vote-may-decide-hazardous-jackson-dam-future/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-17",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "465130f7ec72",
-      "title": "Middlebury housing development gets first go-ahead of new infrastructure program",
-      "summary": "Officials estimate the Community and Housing Infrastructure Program, better known as CHIP, could unleash $2 billion in infrastructure spending over the next decade. \nRead the story on VTDigger here:  Middlebury housing development gets first go-ahead of new infrastructure program.",
-      "url": "https://vtdigger.org/2026/12/17/middlebury-housing-development-gets-first-go-ahead-of-new-infrastructure-program/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-17",
-      "category": "funding",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
