@@ -1,64 +1,26 @@
 {
-  "generated": "2026-12-22T17:44:52.715887Z",
+  "generated": "2026-12-23T17:38:43.384766Z",
   "summary": {
     "total_opportunities": 29,
-    "total_value_low": 1726743456,
-    "total_value_high": 1726743456,
+    "total_value_low": 1721388023,
+    "total_value_high": 1721388023,
     "by_state": {
-      "VT": 2,
+      "VT": 3,
       "NH": 1,
-      "ME": 5,
-      "MA": 22,
+      "ME": 2,
+      "MA": 21,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 29,
-      "news": 5,
-      "funding": 0
+      "dot_letting": 27,
+      "news": 2,
+      "funding": 2
     }
   },
   "dot_lettings": [
-    {
-      "id": "2cd28e5346b1",
-      "state": "MA",
-      "project_id": "616464",
-      "description": "Scheduled and Emergency Structural Repairs at Various Locations",
-      "cost_low": 3495158,
-      "cost_high": 3495158,
-      "cost_display": "$3.5M",
-      "ad_date": "2026-11-21",
-      "let_date": null,
-      "project_type": "Bridge - Construction",
-      "location": "District 2",
-      "district": 2,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616464",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "dc7eb6e39653",
-      "state": "MA",
-      "project_id": "616411",
-      "description": "Traffic Signal Master Control and Cabinet Assembly Installation at Various Locations",
-      "cost_low": 1860275,
-      "cost_high": 1860275,
-      "cost_display": "$1.9M",
-      "ad_date": "2026-11-28",
-      "let_date": null,
-      "project_type": "Traffic Signals",
-      "location": "District 5",
-      "district": 5,
-      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616411",
-      "source": "MassDOT",
-      "business_lines": [
-        "highway"
-      ]
-    },
     {
       "id": "42f693b51d15",
       "state": "MA",
@@ -583,27 +545,27 @@
   ],
   "news": [
     {
-      "id": "4e0a356e8e81",
-      "title": "New construction Falmouth home stands out for its craftsmanship and thoughtful design",
-      "summary": "The five-bedroom home on Blackstrap Road pairs warm wood finishes and custom built-ins with a kitchen built for gathering, a finished walkout level and easy access to Highland Lake.",
-      "url": "https://www.pressherald.com/2026/12/22/new-construction-falmouth-home-stands-out-for-its-craftsmanship-and-thoughtful-design/",
-      "source": "Portland Press Herald",
+      "id": "8b101aeec9b0",
+      "title": "An AP reporter describes the toll fentanyl has taken on New Mexico amid questions over DEA tactics",
+      "summary": "ESPANOLA, N.M. (AP) \u2014 Jim Mustian reported and co-wrote an Associated Press story that revealed the U.S. Drug Enforcement Administration permitted at least 1.4 million fentanyl pills to be distributed in New Mexico as part of an effort to build bigger federal prosecutions against traffickers. Mustia",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/an-ap-reporter-describes-the-toll-fentanyl-has-taken-on-new-mexico-amid-questions-over-dea-tactics/",
+      "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-22",
-      "category": "news",
+      "date": "2026-12-23",
+      "category": "funding",
       "priority": "medium",
       "business_lines": [
-        "highway"
+        "ready_mix"
       ]
     },
     {
-      "id": "b0bedb5d2ce6",
-      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
-      "summary": "SEATTLE (AP) \u2014 Transportation officials prepared the nation\u2019s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make for a dark, cold Christmas. The surprise snowstorm that brought Seat",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-22",
+      "id": "9b2aa926c153",
+      "title": "Music legend dies at 55",
+      "summary": "Tragedy Khadafi, a pioneering Queensbridge rapper whose collaborators included Nas and Mobb Deep, has died at age 55.",
+      "url": "https://www.masslive.com/entertainment/2026/12/music-legend-dies-at-55.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-23",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -611,29 +573,15 @@
       ]
     },
     {
-      "id": "4f46d5ba846f",
-      "title": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
-      "summary": "Municipal leaders had pled with Knox County officials to reconsider the tax hike.",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
-      "source": "Bangor Daily News",
-      "state": "ME",
+      "id": "ab626d1b5e46",
+      "title": "Mail package bomber loses bid for release after almost three decades in prison",
+      "summary": "A federal judge rejected a bid by the killer of a teen in an explosion that took place in Fair Haven in 1998.\nRead the story on VTDigger here:  Mail package bomber loses bid for release after almost three decades in prison.",
+      "url": "https://vtdigger.org/2026/12/22/mail-package-bomber-loses-bid-for-release-after-almost-three-decades-in-prison/",
+      "source": "VTDigger",
+      "state": "VT",
       "date": "2026-12-22",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "d8b9a01cb27d",
-      "title": "Tractor-trailer crashes after losing control on slushy Maine road",
-      "summary": "The driver began to slide out at a curve but overcorrected, causing the tractor-trailer to jackknife.",
-      "url": "https://www.bangordailynews.com/2026/12/22/central-maine/central-maine-police-courts/new-sharon-maine-mile-hill-road-tractor-trailer-crash-slush/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-22",
-      "category": "news",
-      "priority": "medium",
+      "category": "funding",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
