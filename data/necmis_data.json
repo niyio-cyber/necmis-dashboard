@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-23T17:38:43.384766Z",
+  "generated": "2026-12-24T17:28:23.653191Z",
   "summary": {
     "total_opportunities": 29,
     "total_value_low": 1721388023,
     "total_value_high": 1721388023,
     "by_state": {
       "VT": 3,
-      "NH": 1,
-      "ME": 2,
-      "MA": 21,
+      "NH": 2,
+      "ME": 3,
+      "MA": 20,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,7 +16,7 @@
     },
     "by_category": {
       "dot_letting": 27,
-      "news": 2,
+      "news": 3,
       "funding": 2
     }
   },
@@ -545,28 +545,56 @@
   ],
   "news": [
     {
-      "id": "8b101aeec9b0",
-      "title": "An AP reporter describes the toll fentanyl has taken on New Mexico amid questions over DEA tactics",
-      "summary": "ESPANOLA, N.M. (AP) \u2014 Jim Mustian reported and co-wrote an Associated Press story that revealed the U.S. Drug Enforcement Administration permitted at least 1.4 million fentanyl pills to be distributed in New Mexico as part of an effort to build bigger federal prosecutions against traffickers. Mustia",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/an-ap-reporter-describes-the-toll-fentanyl-has-taken-on-new-mexico-amid-questions-over-dea-tactics/",
+      "id": "8d04a36241bc",
+      "title": "Even more overnight closures are coming to Broadway for I-95 bridge work",
+      "summary": "The road will be closed from 8 p.m. to 6 a.m. Sunday through Wednesday.",
+      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-government/bangor-maine-broadway-closures-i95-bridge-work-december-27-30/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-23",
-      "category": "funding",
-      "priority": "medium",
+      "date": "2026-12-24",
+      "category": "news",
+      "priority": "high",
       "business_lines": [
-        "ready_mix"
+        "highway"
       ]
     },
     {
-      "id": "9b2aa926c153",
-      "title": "Music legend dies at 55",
-      "summary": "Tragedy Khadafi, a pioneering Queensbridge rapper whose collaborators included Nas and Mobb Deep, has died at age 55.",
-      "url": "https://www.masslive.com/entertainment/2026/12/music-legend-dies-at-55.html",
-      "source": "MassLive",
-      "state": "MA",
+      "id": "35ae68760954",
+      "title": "Construction of new Bangor YMCA reaches\u00a0halfway point",
+      "summary": "Once complete, the facility will offer improved exercise facilities, new community resources and more childcare offerings.",
+      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-culture/new-bangor-ymca-construction-halfway-point-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-24",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "a379f2260c72",
+      "title": "Conservation gives Vermont farms a future",
+      "summary": "Selling development rights can give farmers money to reinvest while protecting their land for the next generation.\nRead the story on VTDigger here:  Conservation gives Vermont farms a future.",
+      "url": "https://vtdigger.org/2026/12/23/conservation-gives-vermont-farms-a-future/",
+      "source": "VTDigger",
+      "state": "VT",
       "date": "2026-12-23",
       "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "37e64426d0fa",
+      "title": "Bienvenue: I-95 lawsuit expands to include winning bidder",
+      "summary": "Drivers greeted by the Bienvenue signs on I-95 are being welcomed as bystanders in an increasingly bitter dispute over a multi-million real estate deal.\nThe post Bienvenue: I-95 lawsuit expands to include winning bidder appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/23/bienvenue-i-95-lawsuit-expands-to-include-winning-bidder/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-23",
+      "category": "funding",
       "priority": "high",
       "business_lines": [
         "highway"
@@ -582,20 +610,6 @@
       "date": "2026-12-22",
       "category": "funding",
       "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "9818cf0eb501",
-      "title": "State to roll out pilot program to explore renewable diesel fuel",
-      "summary": "A new pilot program aims to test the viability of bringing renewable diesel to Vermont companies and municipalities.\nRead the story on VTDigger here:  State to roll out pilot program to explore renewable diesel fuel.",
-      "url": "https://vtdigger.org/2026/12/20/state-to-roll-out-pilot-program-to-explore-renewable-diesel-fuel/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-20",
-      "category": "news",
-      "priority": "medium",
       "business_lines": [
         "highway"
       ]
