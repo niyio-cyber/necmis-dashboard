@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-24T17:28:23.653191Z",
+  "generated": "2026-12-25T17:25:25.144537Z",
   "summary": {
-    "total_opportunities": 29,
+    "total_opportunities": 30,
     "total_value_low": 1721388023,
     "total_value_high": 1721388023,
     "by_state": {
       "VT": 3,
       "NH": 2,
-      "ME": 3,
-      "MA": 20,
+      "ME": 4,
+      "MA": 21,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 27,
-      "news": 3,
-      "funding": 2
+      "news": 4,
+      "funding": 3
     }
   },
   "dot_lettings": [
@@ -545,13 +545,27 @@
   ],
   "news": [
     {
-      "id": "8d04a36241bc",
-      "title": "Even more overnight closures are coming to Broadway for I-95 bridge work",
-      "summary": "The road will be closed from 8 p.m. to 6 a.m. Sunday through Wednesday.",
-      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-government/bangor-maine-broadway-closures-i95-bridge-work-december-27-30/",
+      "id": "0dadd8b7d308",
+      "title": "Northport breaks ground on new town office",
+      "summary": "The new building, located at 16 Beech Hill Road, will be twice as big as the current one.",
+      "url": "https://www.bangordailynews.com/2026/12/25/midcoast/midcoast-government/northport-maine-new-town-office-joam40zk0w/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "c587416a4495",
+      "title": "Western Maine bridge believed to have collapsed amid flooding",
+      "summary": "The bridge on Howe Hill Road in the Oxford County town of Greenwood reportedly was washed out by flooding.",
+      "url": "https://www.bangordailynews.com/2026/12/24/central-maine/central-maine-police-courts/greenwood-maine-bridge-collapse/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-25",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -559,15 +573,29 @@
       ]
     },
     {
-      "id": "35ae68760954",
-      "title": "Construction of new Bangor YMCA reaches\u00a0halfway point",
-      "summary": "Once complete, the facility will offer improved exercise facilities, new community resources and more childcare offerings.",
-      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-culture/new-bangor-ymca-construction-halfway-point-joam40zk0w/",
+      "id": "f6655f6e1d41",
+      "title": "CBS and Fox NFL announcers are working for Netflix this Christmas. Here\u2019s why",
+      "summary": "Why are CBS and Fox NFL announcers working for Netflix on Christmas? Here\u2019s how their broadcasting deals work and what fans can expect this holiday.",
+      "url": "https://www.masslive.com/sports/2026/12/why-are-cbs-and-fox-nfl-announcers-calling-christmas-day-games-on-netflix.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-25",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "528b1fc85dce",
+      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing. Ricardo Larrondo Mendoza, 56, and his daughter, Sofia Larrondo Hernandez Mejia, 25, wer",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained/",
       "source": "Bangor Daily News",
       "state": "ME",
       "date": "2026-12-24",
-      "category": "news",
-      "priority": "medium",
+      "category": "funding",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
