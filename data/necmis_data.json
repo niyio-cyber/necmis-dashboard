@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-25T17:25:25.144537Z",
+  "generated": "2026-12-26T16:41:34.212532Z",
   "summary": {
-    "total_opportunities": 30,
-    "total_value_low": 1721388023,
-    "total_value_high": 1721388023,
+    "total_opportunities": 39,
+    "total_value_low": 1773203359,
+    "total_value_high": 1773203359,
     "by_state": {
-      "VT": 3,
+      "VT": 2,
       "NH": 2,
-      "ME": 4,
-      "MA": 21,
+      "ME": 3,
+      "MA": 31,
       "NY": 1,
       "RI": 1,
       "CT": 1,
       "PA": 1
     },
     "by_category": {
-      "dot_letting": 27,
-      "news": 4,
+      "dot_letting": 36,
+      "news": 3,
       "funding": 3
     }
   },
@@ -291,6 +291,26 @@
       ]
     },
     {
+      "id": "915ec359a846",
+      "state": "MA",
+      "project_id": "616325",
+      "description": "Pavement Preservation on SR128 (MM 42.09-47.14)",
+      "cost_low": 7233499,
+      "cost_high": 7233499,
+      "cost_display": "$7.2M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Highway - Construction , Pavement - Surfacing",
+      "location": "Beverly - Danvers",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616325",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "hma"
+      ]
+    },
+    {
       "id": "870573be38bd",
       "state": "MA",
       "project_id": "609532",
@@ -330,6 +350,82 @@
       ]
     },
     {
+      "id": "8c59afe0139f",
+      "state": "MA",
+      "project_id": "616289",
+      "description": "Pavement Preservation on I-91 (MM 37.72-40.04)",
+      "cost_low": 2804463,
+      "cost_high": 2804463,
+      "cost_display": "$2.8M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "Deerfield",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616289",
+      "source": "MassDOT",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "0b820e7eb912",
+      "state": "MA",
+      "project_id": "616515",
+      "description": "Bridge Washing and Cleaning at Various Locations",
+      "cost_low": 3602810,
+      "cost_high": 3602810,
+      "cost_display": "$3.6M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Painting - Structural",
+      "location": "District 6",
+      "district": 6,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616515",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "e1c9bcdd963d",
+      "state": "MA",
+      "project_id": "616323",
+      "description": "Pavement Preservation on SR116 (MM 24.06-28.70)",
+      "cost_low": 4855982,
+      "cost_high": 4855982,
+      "cost_display": "$4.9M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "Amherst - Sunderland",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616323",
+      "source": "MassDOT",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "da03ad5c5abe",
+      "state": "MA",
+      "project_id": "613708",
+      "description": "Intersection Improvements on Greenfield Road (Routes 5/10) at Mill Village Road and North Main Street",
+      "cost_low": 3042186,
+      "cost_high": 3042186,
+      "cost_display": "$3.0M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Highway - Construction",
+      "location": "Deerfield",
+      "district": 2,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=613708",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "0be240e3ba3e",
       "state": "MA",
       "project_id": "616474",
@@ -346,6 +442,25 @@
       "source": "MassDOT",
       "business_lines": [
         "hma"
+      ]
+    },
+    {
+      "id": "e79dd320f218",
+      "state": "MA",
+      "project_id": "610823",
+      "description": "Intersection Improvements at Willard Street and Ricciuti Drive",
+      "cost_low": 2848290,
+      "cost_high": 2848290,
+      "cost_display": "$2.8M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Highway - Construction",
+      "location": "Quincy",
+      "district": 6,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=610823",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway"
       ]
     },
     {
@@ -366,6 +481,66 @@
       "business_lines": [
         "highway",
         "ready_mix"
+      ]
+    },
+    {
+      "id": "fb256be270f0",
+      "state": "MA",
+      "project_id": "612058",
+      "description": "Resurfacing and Related Work on I-495",
+      "cost_low": 12702045,
+      "cost_high": 12702045,
+      "cost_display": "$12.7M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "Bridgewater - Norton - Raynham - Taunton",
+      "district": 5,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=612058",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "hma"
+      ]
+    },
+    {
+      "id": "edcdc6b0c23c",
+      "state": "MA",
+      "project_id": "613318",
+      "description": "Interstate Pavement Preservation and Related Work on I-95",
+      "cost_low": 9523489,
+      "cost_high": 9523489,
+      "cost_display": "$9.5M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Pavement - Surfacing",
+      "location": "Burlington - Woburn",
+      "district": 4,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=613318",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "hma"
+      ]
+    },
+    {
+      "id": "51c10980d25d",
+      "state": "MA",
+      "project_id": "616299",
+      "description": "Resurfacing and Related Work on Route 7",
+      "cost_low": 5202572,
+      "cost_high": 5202572,
+      "cost_display": "$5.2M",
+      "ad_date": "2026-12-26",
+      "let_date": null,
+      "project_type": "Highway - Construction , Pavement - Surfacing",
+      "location": "Sheffield",
+      "district": 1,
+      "url": "https://hwy.massdot.state.ma.us/webapps/const/statusReport.asp?projnum=616299",
+      "source": "MassDOT",
+      "business_lines": [
+        "highway",
+        "hma"
       ]
     },
     {
@@ -545,13 +720,27 @@
   ],
   "news": [
     {
-      "id": "0dadd8b7d308",
-      "title": "Northport breaks ground on new town office",
-      "summary": "The new building, located at 16 Beech Hill Road, will be twice as big as the current one.",
-      "url": "https://www.bangordailynews.com/2026/12/25/midcoast/midcoast-government/northport-maine-new-town-office-joam40zk0w/",
+      "id": "86be7339985f",
+      "title": "Maine sued for a second time over lobster boat tracking rules",
+      "summary": "The rules require lobstermen with federal fishing permits to install monitors on their boats that continuously track their location.",
+      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/maine-sued-for-second-time-over-lobster-boat-tracking-rules/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "138ee1e3a317",
+      "title": "Maine solar development plummets to 7-year low",
+      "summary": "New solar energy construction dropped in recent years after state lawmakers cut back on incentives for solar projects.",
+      "url": "https://www.bangordailynews.com/2026/12/26/state/maine-solar-development-plummets-to-7-year-low/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-26",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -559,43 +748,29 @@
       ]
     },
     {
-      "id": "c587416a4495",
-      "title": "Western Maine bridge believed to have collapsed amid flooding",
-      "summary": "The bridge on Howe Hill Road in the Oxford County town of Greenwood reportedly was washed out by flooding.",
-      "url": "https://www.bangordailynews.com/2026/12/24/central-maine/central-maine-police-courts/greenwood-maine-bridge-collapse/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-25",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "f6655f6e1d41",
-      "title": "CBS and Fox NFL announcers are working for Netflix this Christmas. Here\u2019s why",
-      "summary": "Why are CBS and Fox NFL announcers working for Netflix on Christmas? Here\u2019s how their broadcasting deals work and what fans can expect this holiday.",
-      "url": "https://www.masslive.com/sports/2026/12/why-are-cbs-and-fox-nfl-announcers-calling-christmas-day-games-on-netflix.html",
+      "id": "b9d352deffa1",
+      "title": "Dear Annie: My wife enjoyed a girls\u2019 getaway. Why is my weekend with the guys forbidden?",
+      "summary": "Am I being insensitive to her feelings, or is she asking too much of me?",
+      "url": "https://www.masslive.com/advice/2026/12/dear-annie-my-wife-enjoyed-a-girls-getaway-why-is-my-weekend-with-the-guys-forbidden.html",
       "source": "MassLive",
       "state": "MA",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "news",
-      "priority": "medium",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "528b1fc85dce",
-      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing. Ricardo Larrondo Mendoza, 56, and his daughter, Sofia Larrondo Hernandez Mejia, 25, wer",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-24",
+      "id": "caca1b5b6ed1",
+      "title": "Trump\u2019s border wall threatens cacti of spiritual importance for a Native American tribe",
+      "summary": "The Tohono O'odham Nation is fighting border wall construction that threatens hundreds of sacred saguaro cacti, after a federal court denied attempts to halt the project.",
+      "url": "https://www.masslive.com/native-american-news/2026/12/trumps-border-wall-threatens-cacti-of-spiritual-importance-for-a-native-american-tribe.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-26",
       "category": "funding",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -622,20 +797,6 @@
       "source": "InDepthNH",
       "state": "NH",
       "date": "2026-12-23",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "ab626d1b5e46",
-      "title": "Mail package bomber loses bid for release after almost three decades in prison",
-      "summary": "A federal judge rejected a bid by the killer of a teen in an explosion that took place in Fair Haven in 1998.\nRead the story on VTDigger here:  Mail package bomber loses bid for release after almost three decades in prison.",
-      "url": "https://vtdigger.org/2026/12/22/mail-package-bomber-loses-bid-for-release-after-almost-three-decades-in-prison/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-22",
       "category": "funding",
       "priority": "high",
       "business_lines": [
