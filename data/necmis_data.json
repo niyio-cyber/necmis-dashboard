@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-26T16:41:34.212532Z",
+  "generated": "2026-12-27T17:08:17.794320Z",
   "summary": {
-    "total_opportunities": 39,
+    "total_opportunities": 38,
     "total_value_low": 1773203359,
     "total_value_high": 1773203359,
     "by_state": {
-      "VT": 2,
+      "VT": 1,
       "NH": 2,
       "ME": 3,
-      "MA": 31,
+      "MA": 30,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 36,
-      "news": 3,
-      "funding": 3
+      "news": 2,
+      "funding": 2
     }
   },
   "dot_lettings": [
@@ -720,6 +720,20 @@
   ],
   "news": [
     {
+      "id": "b80e921b5843",
+      "title": "How to watch AKC National Championship Dog Show 2026 on ABC for free without cable",
+      "summary": "The three-hour broadcast begins at noon ET, with a primetime special following at 7 p.m.",
+      "url": "https://www.masslive.com/tv/2026/12/how-to-watch-the-2026-akc-national-championship-dog-show-on-abc-for-free-without-cable.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-27",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "86be7339985f",
       "title": "Maine sued for a second time over lobster boat tracking rules",
       "summary": "The rules require lobstermen with federal fishing permits to install monitors on their boats that continuously track their location.",
@@ -741,48 +755,6 @@
       "source": "Bangor Daily News",
       "state": "ME",
       "date": "2026-12-26",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "b9d352deffa1",
-      "title": "Dear Annie: My wife enjoyed a girls\u2019 getaway. Why is my weekend with the guys forbidden?",
-      "summary": "Am I being insensitive to her feelings, or is she asking too much of me?",
-      "url": "https://www.masslive.com/advice/2026/12/dear-annie-my-wife-enjoyed-a-girls-getaway-why-is-my-weekend-with-the-guys-forbidden.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-26",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "caca1b5b6ed1",
-      "title": "Trump\u2019s border wall threatens cacti of spiritual importance for a Native American tribe",
-      "summary": "The Tohono O'odham Nation is fighting border wall construction that threatens hundreds of sacred saguaro cacti, after a federal court denied attempts to halt the project.",
-      "url": "https://www.masslive.com/native-american-news/2026/12/trumps-border-wall-threatens-cacti-of-spiritual-importance-for-a-native-american-tribe.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-26",
-      "category": "funding",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a379f2260c72",
-      "title": "Conservation gives Vermont farms a future",
-      "summary": "Selling development rights can give farmers money to reinvest while protecting their land for the next generation.\nRead the story on VTDigger here:  Conservation gives Vermont farms a future.",
-      "url": "https://vtdigger.org/2026/12/23/conservation-gives-vermont-farms-a-future/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-23",
       "category": "news",
       "priority": "medium",
       "business_lines": [
