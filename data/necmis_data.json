@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-27T17:08:17.794320Z",
+  "generated": "2026-12-28T21:13:17.970236Z",
   "summary": {
     "total_opportunities": 38,
     "total_value_low": 1773203359,
     "total_value_high": 1773203359,
     "by_state": {
-      "VT": 1,
+      "VT": 3,
       "NH": 2,
-      "ME": 3,
-      "MA": 30,
+      "ME": 4,
+      "MA": 29,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,7 +16,7 @@
     },
     "by_category": {
       "dot_letting": 36,
-      "news": 2,
+      "news": 4,
       "funding": 2
     }
   },
@@ -720,27 +720,13 @@
   ],
   "news": [
     {
-      "id": "b80e921b5843",
-      "title": "How to watch AKC National Championship Dog Show 2026 on ABC for free without cable",
-      "summary": "The three-hour broadcast begins at noon ET, with a primetime special following at 7 p.m.",
-      "url": "https://www.masslive.com/tv/2026/12/how-to-watch-the-2026-akc-national-championship-dog-show-on-abc-for-free-without-cable.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-27",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "86be7339985f",
-      "title": "Maine sued for a second time over lobster boat tracking rules",
-      "summary": "The rules require lobstermen with federal fishing permits to install monitors on their boats that continuously track their location.",
-      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/maine-sued-for-second-time-over-lobster-boat-tracking-rules/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-26",
+      "id": "90899f302f5d",
+      "title": "Vermont lawmakers prepare for tight budget pressures on healthcare in 2027",
+      "summary": "As the full impacts of federal decisions come to bear, lawmakers seek to balance the broad healthcare visions from the campaign trail with maintaining funding for what Medicaid already covers.\nRead the story on VTDigger here:  Vermont lawmakers prepare for tight budget pressures on healthcare in 20",
+      "url": "https://vtdigger.org/2026/12/28/vermont-lawmakers-prepare-for-tight-budget-pressures-on-healthcare-in-2027/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-28",
       "category": "funding",
       "priority": "medium",
       "business_lines": [
@@ -748,13 +734,55 @@
       ]
     },
     {
-      "id": "138ee1e3a317",
-      "title": "Maine solar development plummets to 7-year low",
-      "summary": "New solar energy construction dropped in recent years after state lawmakers cut back on incentives for solar projects.",
-      "url": "https://www.bangordailynews.com/2026/12/26/state/maine-solar-development-plummets-to-7-year-low/",
-      "source": "Bangor Daily News",
+      "id": "16bfcb827ae7",
+      "title": "After decades of restriction, Jericho takes steps to encourage housing and denser development",
+      "summary": "The affluent bedroom community needs more families with kids to move in, and town leaders think zoning changes are one piece of the solution. \nRead the story on VTDigger here:  After decades of restriction, Jericho takes steps to encourage housing and denser development.",
+      "url": "https://vtdigger.org/2026/12/28/after-decades-of-restriction-jericho-takes-steps-to-encourage-housing-and-denser-development/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-28",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "a24c1a6cb7e1",
+      "title": "Precise cause of deadly Acton fire unlikely to be determined",
+      "summary": "Officials don't know whether the home on Flat Ground Road had working smoke alarms, but even if it did, it's unclear whether the 6 people inside would have been able to get out.",
+      "url": "https://www.pressherald.com/2026/12/28/precise-cause-of-deadly-acton-fire-unlikely-to-be-determined/",
+      "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "02f2f3d472ac",
+      "title": "Christmas fire that destroyed Biddeford bar ruled accidental",
+      "summary": "The sisters who own Ap\u00e9ro plan to share more information Tuesday about what's next for the cocktail bar in the wake of the fire.",
+      "url": "https://www.pressherald.com/2026/12/28/christmas-fire-that-destroyed-biddeford-bar-ruled-accidental/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-28",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "5fa96933deb9",
+      "title": "Lewiston police say car destroyed memorial to mass shooting victims",
+      "summary": "A 32-year-old Auburn driver left the roadway and struck the longstanding memorial at Just-In-Time Recreation, causing significant damage, police say.",
+      "url": "https://www.pressherald.com/2026/12/28/police-say-an-accident-saturday-destroyed-lewistons-love-always-wins-memorial-to-mass-shooting-victims-2/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-28",
       "category": "news",
       "priority": "medium",
       "business_lines": [
