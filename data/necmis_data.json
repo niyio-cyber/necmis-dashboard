@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28T21:13:17.970236Z",
+  "generated": "2026-12-29T18:20:49.635124Z",
   "summary": {
-    "total_opportunities": 38,
+    "total_opportunities": 39,
     "total_value_low": 1773203359,
     "total_value_high": 1773203359,
     "by_state": {
       "VT": 3,
       "NH": 2,
-      "ME": 4,
-      "MA": 29,
+      "ME": 1,
+      "MA": 32,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 36,
-      "news": 4,
-      "funding": 2
+      "news": 3,
+      "funding": 3
     }
   },
   "dot_lettings": [
@@ -720,6 +720,49 @@
   ],
   "news": [
     {
+      "id": "0f04954187c3",
+      "title": "In praise of those who make Springfield work | Shane Dillon",
+      "summary": "In praise of the people who make up the backbone of our municipal government.",
+      "url": "https://www.masslive.com/opinion/2026/12/in-praise-of-those-who-make-springfield-work-shane-dillon.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-29",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "fc83dc5ce0a1",
+      "title": "City manager backs tax break for 74 new Worcester apartments",
+      "summary": "Worcester City Manager Eric Batista is proposing an $833K tax break for a 74-unit apartment development on Chandler and Irving Streets.",
+      "url": "https://www.masslive.com/centralmass/2026/12/worcester-city-manager-seeks-833k-tax-break-for-74-chandler-street-apartments.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-29",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "89ac49893d98",
+      "title": "Here\u2019s what we know about a truck crash that killed 41 people in Africa",
+      "summary": "Nigeria recorded another deadly road crash, adding to thousands of fatalities already reported in 2026.",
+      "url": "https://www.masslive.com/news/2026/12/heres-what-we-know-about-a-truck-crash-that-killed-41-people.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-29",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway",
+        "aggregates"
+      ]
+    },
+    {
       "id": "90899f302f5d",
       "title": "Vermont lawmakers prepare for tight budget pressures on healthcare in 2027",
       "summary": "As the full impacts of federal decisions come to bear, lawmakers seek to balance the broad healthcare visions from the campaign trail with maintaining funding for what Medicaid already covers.\nRead the story on VTDigger here:  Vermont lawmakers prepare for tight budget pressures on healthcare in 20",
@@ -740,48 +783,6 @@
       "url": "https://vtdigger.org/2026/12/28/after-decades-of-restriction-jericho-takes-steps-to-encourage-housing-and-denser-development/",
       "source": "VTDigger",
       "state": "VT",
-      "date": "2026-12-28",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a24c1a6cb7e1",
-      "title": "Precise cause of deadly Acton fire unlikely to be determined",
-      "summary": "Officials don't know whether the home on Flat Ground Road had working smoke alarms, but even if it did, it's unclear whether the 6 people inside would have been able to get out.",
-      "url": "https://www.pressherald.com/2026/12/28/precise-cause-of-deadly-acton-fire-unlikely-to-be-determined/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-28",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "02f2f3d472ac",
-      "title": "Christmas fire that destroyed Biddeford bar ruled accidental",
-      "summary": "The sisters who own Ap\u00e9ro plan to share more information Tuesday about what's next for the cocktail bar in the wake of the fire.",
-      "url": "https://www.pressherald.com/2026/12/28/christmas-fire-that-destroyed-biddeford-bar-ruled-accidental/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-28",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "5fa96933deb9",
-      "title": "Lewiston police say car destroyed memorial to mass shooting victims",
-      "summary": "A 32-year-old Auburn driver left the roadway and struck the longstanding memorial at Just-In-Time Recreation, causing significant damage, police say.",
-      "url": "https://www.pressherald.com/2026/12/28/police-say-an-accident-saturday-destroyed-lewistons-love-always-wins-memorial-to-mass-shooting-victims-2/",
-      "source": "Portland Press Herald",
-      "state": "ME",
       "date": "2026-12-28",
       "category": "news",
       "priority": "medium",
