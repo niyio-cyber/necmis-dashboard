@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-31T18:17:13.161020Z",
+  "generated": "2027-01-01T18:36:08.888896Z",
   "summary": {
-    "total_opportunities": 37,
+    "total_opportunities": 36,
     "total_value_low": 1773203359,
     "total_value_high": 1773203359,
     "by_state": {
-      "VT": 2,
-      "NH": 1,
-      "ME": 1,
-      "MA": 30,
+      "VT": 1,
+      "NH": 2,
+      "ME": 3,
+      "MA": 29,
       "NY": 1,
       "RI": 1,
       "CT": 1,
@@ -16,8 +16,8 @@
     },
     "by_category": {
       "dot_letting": 36,
-      "news": 1,
-      "funding": 1
+      "news": 3,
+      "funding": 0
     }
   },
   "dot_lettings": [
@@ -720,28 +720,42 @@
   ],
   "news": [
     {
-      "id": "9bd16a5276a6",
-      "title": "\u2018Bridgerton\u2019 sets season 5 premiere date \u2014 see when the beloved Netflix series returns",
-      "summary": "Netflix has announced the 'Bridgerton' season 5 premiere date",
-      "url": "https://www.masslive.com/entertainment/2026/12/bridgerton-sets-season-5-premiere-date-see-when-the-beloved-netflix-series-returns.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-31",
+      "id": "efc373d42625",
+      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
+      "summary": "A direct route from Millinocket would cut more than 20 miles off the drive to the national monument, but roads won\u2019t open overnight.",
+      "url": "https://www.pressherald.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2027-01-01",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "90899f302f5d",
-      "title": "Vermont lawmakers prepare for tight budget pressures on healthcare in 2027",
-      "summary": "As the full impacts of federal decisions come to bear, lawmakers seek to balance the broad healthcare visions from the campaign trail with maintaining funding for what Medicaid already covers.\nRead the story on VTDigger here:  Vermont lawmakers prepare for tight budget pressures on healthcare in 20",
-      "url": "https://vtdigger.org/2026/12/28/vermont-lawmakers-prepare-for-tight-budget-pressures-on-healthcare-in-2027/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-28",
-      "category": "funding",
+      "id": "50cf5290bc0f",
+      "title": "With proposed changes to housing rules, Harpswell seeks to balance state law with local priorities",
+      "summary": "The Housing Committee is proposing changes to building ordinances that would remove some restrictions on accessory dwelling units but push all new construction further back from shorelines.",
+      "url": "https://www.pressherald.com/2026/12/31/with-proposed-changes-to-housing-rules-harpswell-seeks-to-balance-state-law-with-local-priorities/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-31",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "1d41f0d65c5b",
+      "title": "Woman Found Deceased After House Fire in Langdon",
+      "summary": "At 6:23 a.m., a 911 caller reported a structure fire on Mellish Road near Cheshire Turnpike with initial reports of entrapment.\nThe post Woman Found Deceased After House Fire in Langdon appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/31/woman-found-deceased-after-house-fire-in-langdon/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-31",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
